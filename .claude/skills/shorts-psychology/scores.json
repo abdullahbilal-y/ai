@@ -1,0 +1,11 @@
+{
+  "weights": {"instant_read":3,"broken_belief":3,"demand":3,"about_you":2,"stakes":2,"visible_process":2,"senses":1,"awe":1,"supply":1,"safe_to_monetize":1},
+  "genres": {
+    "Your own body":         {"instant_read":3,"broken_belief":2,"demand":2,"about_you":3,"stakes":3,"visible_process":3,"senses":2,"awe":1,"supply":3,"safe_to_monetize":1},
+    "How animals are built": {"instant_read":3,"broken_belief":3,"demand":2,"about_you":1,"stakes":2,"visible_process":3,"senses":2,"awe":2,"supply":3,"safe_to_monetize":3},
+    "Split-second machines": {"instant_read":2,"broken_belief":2,"demand":2,"about_you":2,"stakes":3,"visible_process":3,"senses":3,"awe":1,"supply":3,"safe_to_monetize":3},
+    "Everyday objects":      {"instant_read":3,"broken_belief":2,"demand":2,"about_you":2,"stakes":1,"visible_process":3,"senses":2,"awe":0,"supply":3,"safe_to_monetize":3},
+    "Space what-if":         {"instant_read":2,"broken_belief":3,"demand":1,"about_you":1,"stakes":3,"visible_process":2,"senses":2,"awe":3,"supply":2,"safe_to_monetize":2},
+    "Disasters and survival":{"instant_read":2,"broken_belief":2,"demand":2,"about_you":1,"stakes":3,"visible_process":2,"senses":2,"awe":1,"supply":2,"safe_to_monetize":1}
+  }
+}

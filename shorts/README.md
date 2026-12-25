@@ -8,6 +8,8 @@
 | 2 | **Split-second machines**: what happens inside, in slow motion | `airbag` | "In a crash, your airbag has to beat your face to the steering wheel." |
 | 3 | **Space "what if"**: one continuous fall with a live depth counter | `jupiter` | "If you jumped into Jupiter, you would never hit the ground." |
 
+> **Updated recommendation:** animal superpowers *measured against the viewer's own body*. Scored against attention psychology, animals and the human body tied. See [`genres.md`](../.claude/skills/shorts-psychology/genres.md), and [`lessons.md`](../.claude/skills/shorts-psychology/lessons.md) for the script rules and an audit of these three Shorts.
+
 ## How the niches were picked
 
 **Nobody publishes viewed-vs-swiped data by niche.** The ranking is a judgement from the evidence below, not a measured result. YouTube Studio numbers from these three pilots are the real test.
@@ -20,7 +22,7 @@
 
 Why animals rank first: every species is a new episode, the "this should kill it, but it doesn't" hook repeats without feeling templated, and few large channels turned up in the search. Pick **one** niche for the channel; mixing all three muddies the audience.
 
-**Next ten for niche 1:** woodpecker (why its brain survives), elephant trunk (no bones, tens of thousands of muscle bundles), mantis shrimp punch, whale heart, owl neck, gecko feet, camel in heat, electric eel, hummingbird heart, octopus with three hearts.
+**Next ten for niche 1:** woodpecker (why its brain survives, and it isn't a cushioned skull), elephant trunk (no bones, tens of thousands of muscle bundles), mantis shrimp punch, whale heart, owl neck, gecko feet, camel in heat, electric eel, hummingbird heart, octopus with three hearts.
 
 ## Publishing copy
 
