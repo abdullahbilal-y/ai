@@ -1,43 +1,52 @@
 ---
 name: shorts-psychology
-description: Checks YouTube Shorts ideas, genres, scripts, hooks and finished edits against the psychology of attention and persuasion. Use before choosing a genre or topic, while writing or rewriting a Short's script or hook, and when reviewing a rendered Short or its retention numbers.
+description: Designs and checks YouTube Shorts built on the "challenge trigger" - viewers stay to find out whether they are as sharp as they think. Use before choosing a topic or format, while writing a hook or script, and when reviewing a rendered Short or its retention numbers.
 ---
 
 # Shorts psychology
 
-Read `lessons.md` first. It holds the principles, how strong the evidence is for each, and the myths to avoid.
+The channel's niche is a feeling, not a topic: **"let's see if I can do this."** Topics change every episode; that trigger does not.
 
-## Choosing a genre or topic
+Read `lessons.md` for the principles and evidence, `formats.md` for formats, hooks, episode ideas and a full example script.
 
-1. Score each candidate 0-3 on the ten tests in `genres.md`. Write the reason for each score before adding anything up.
-2. Copy `scores.json`, replace the candidates, and run `python3 score.py your-file.json`.
-3. If the leader wins under half the stress tests, call it a tie and say so. Break ties by making one Short of each and comparing "viewed vs swiped away".
-4. Do not raise a score because the user likes the idea. Say where their favourite loses.
+## When the user gives an example
+
+An example shows the feeling they want. It is not the brief.
+
+1. Say in one line what makes the example work.
+2. List at least eight ideas with the same mechanism on different topics. The example may be one of them, never the seed for the rest.
+3. Look for evidence against the mechanism too, and report it.
+4. If your answer closely matches their example, say why it beat the others or keep looking.
+
+## Choosing a format or episode
+
+1. Score candidates 0-3 on the ten tests in `formats.md`, writing the reason first.
+2. Copy `formats.json`, replace the entries, run `python3 score.py your-file.json`.
+3. If the leader wins under half the stress tests, call it a tie.
+4. Do not use the same format, setting or opening line twice in a row.
 
 ## Writing a script
 
-1. Finish this sentence before writing: "Viewers believe ___, but actually ___." No answer means no video.
-2. Write the first second as three things at once: **picture**, **on-screen words** (3-4 at most), **sound**. The danger or the contradiction must be visible with the sound off.
-3. Pick a story shape from `lessons.md` section 3.
-4. Mark where each question opens and closes. At least one must be open at every moment until the last line.
-5. Run the gate below, then fact-check every claim. A hook the video does not pay off fails.
+1. Fill in: "Viewers think they can ___. Most get it wrong because ___. Afterwards they can ___." If any blank is empty, there is no video.
+2. Use the five beats: **test, commit, miss, tell, win** (`lessons.md` section 2).
+3. The test must be visible, muted, in the first second.
+4. Write for the user's own voice: short lines, one breath each, no tongue-twisters. **Never use an AI voice.** Hand over the script with a time per line, and take the recording through `shorts/tools/record.py`.
 
 ## Gate
 
-Answer yes or no, quoting the line or frame that proves it. Fix every "no" in 1-5 before rendering.
+Answer yes or no, quoting the line or frame that proves it. Fix every "no" in 1-7 before rendering.
 
-1. Muted, on the first frame: can a stranger name the subject?
-2. Muted, by 1.0 s: can they see that something is wrong, at risk or impossible?
-3. Does the hook break something the viewer already believes?
-4. Is the main question still open until the last fifth of the video?
-5. Is every claim true and sourced, and does the ending deliver what the hook promised?
-6. Is the viewer's own body or life in it within about 5 s?
-7. Does the picture show the change happening, not just before and after?
-8. Does each sound mark something visible?
-9. Does a new question, reveal or view arrive at least every 4 s or so?
-10. Does the last line run into the first one?
-11. Could someone retell it in one sentence?
+1. Muted, by 1.0 s: can a stranger see there is something to solve?
+2. Does it look like something they could do?
+3. Do they have to commit to an answer before the reveal?
+4. Is there a documented reason people get it wrong? Name the source.
+5. Does missing it feel normal, never stupid?
+6. Do they get a win before the end, using what they just learned?
+7. Is every number, "expert" and "pro" claim true, and is the answer shown in the video?
+8. Is the final answer held until the last fifth?
+9. Is the answer undeniable on screen, with no room for "well, actually"?
+10. Does the end run back into the start?
 
 ## After publishing
 
-Use the table in `lessons.md` section 6 to turn YouTube Studio numbers into one change for the next Short. Real numbers beat everything in this skill: when they disagree, edit `lessons.md` and note the video that showed it.
+Use `lessons.md` section 7 to turn YouTube Studio numbers into one change. Real numbers beat everything here: when they disagree, edit the lesson and name the video that showed it.

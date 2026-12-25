@@ -17,7 +17,43 @@ The viewer is not choosing your video. It is already playing, and they are decid
 
 Do not save the strongest word for the end of the first sentence.
 
-## 2. What holds attention
+## 2. The challenge trigger
+
+**The idea.** People believe they are sharper than average and quietly suspect they have a talent nobody has noticed. Show them a test and they stay to find out.
+
+**What supports it**
+
+- **People do rate themselves above average.** Pooled over 950,000 people, the effect is large, reported as d = 0.78 ([Zell 2020](https://eprints.soton.ac.uk/435685), [summary](https://www.psychologytoday.com/sg/blog/getting-along-and-getting-ahead/202001/people-think-theyre-better-average-how-much-better)). **A**
+- **They think they understand everyday things until asked to explain them.** Seeing only the outside of a device keeps that confidence high; seeing its insides lowers it ([2024 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11276545)). **A**
+- **Committing to a guess makes the answer matter.** Asking a question first improves learning of the answer, g = 0.54 ([2024 meta-analysis](https://doi.org/10.3758/s13423-023-02353-8)), and guessing seems to raise curiosity. **A** for learning, **B** for curiosity.
+- **Solving something feels good.** Sudden insight was followed by reward-related brain activity in many people, though not all ([Drexel 2020](https://drexel.edu/news/archive/2020/april/creative-insight-triggers-neural-reward)). **B**
+
+**What can break it**
+
+- **"Impossible" can backfire.** On hard tasks the effect *reverses*: people assume they are worse than others ([replicated 2022, 756 people](https://cambridge.org/core/services/aop-cambridge-core/content/view/3FA56FE11BABF1005793F0FBD243EC80/S1930297500009189a.pdf/both-better-and-worse-than-others-depending-on-difficultyreplication-and-extensions-of-krugers-1999-above-and-below-averageeffects.pdf)). **A**
+  → **It must look easy and be hard.** Familiar object, simple question, surprising answer.
+- **Failing makes people tune out.** In five studies (1,674 people), being told they were wrong bruised the ego and they learned *less*. They learned fine from *other people's* mistakes ([Eskreis-Winkler & Fishbach 2019](https://pubmed.ncbi.nlm.nih.gov/31702452/)). **A**
+  → Make missing it normal ("4 in 10 people pick this one"), let someone on screen fail first, and give a win before the end.
+- **There is no magic difficulty.** Some studies find a sweet spot, one suggesting about 70% success ([2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8482356)); a pre-registered one found none ([2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9890114)). **B**, mixed.
+- **Near-misses are overrated.** The slot-machine finding that "almost winning" keeps people playing has failed to replicate ([2019](https://www.ualberta.ca/science/science-news/2019/september/gambling-behaviour-near-misses)). **B**
+
+No study found tests "only experts know this" as a video hook. That part is a well-supported bet, not a fact.
+
+**Hint, don't ask.** "Are you an expert?" invites "no". "A lifeguard would already be moving" lets them cast themselves. In 46,605 brand TikTok hooks, curiosity and urgency did better than speaking directly to the viewer ([preprint](https://sciety.org/articles/activity/10.31235/osf.io/rj2mz_v1), correlation only). **C**
+
+**The five beats**
+
+| Beat | Time (30 s) | What happens | Why |
+|---|---|---|---|
+| **Test** | 0-2 s | The puzzle is on screen, in one glance | "I can do this" |
+| **Commit** | 2-6 s | "Pick one." A short count | A guess makes the answer theirs |
+| **Miss** | 6-12 s | Knock out the popular wrong answers one by one. Never mock | The question stays open, and missing is normal |
+| **Tell** | 12-22 s | What trained people look for, shown not told | They gain the skill |
+| **Win** | 22-30 s | A new round they can now solve, looping into the first | They leave feeling sharp |
+
+**Use true difficulty.** "Only 1% can solve this" is usually invented. Real failure rates are stranger and safer: 84 of 85 students could not draw the Apple logo. `formats.md` lists more.
+
+## 3. What holds attention
 
 **Open a gap they can almost close.** Curiosity is highest when people half-know the answer, and lower when they know nothing or everything ([Kang 2009](https://www.cmu.edu/dietrich/sds/docs/loewenstein/WickCandleLearning.pdf), [replicated 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10243256)). They also wait longer for answers that feel important. **A**
 → Start from something familiar (a giraffe drinking), then break it. Obscure subjects need a familiar way in.
@@ -57,7 +93,7 @@ Do not save the strongest word for the end of the first sentence.
 **Replays.** Suspense fades on repeat viewing, though reported enjoyment did not differ significantly ([2020 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7644968), 50 people). **B**
 → Suspense will not earn a second watch. A seamless loop plus a detail they missed might. **C**
 
-## 3. Story shapes borrowed from ads
+## 4. Story shapes borrowed from ads
 
 The ad formulas are craft, not science: no controlled comparison of them turned up. **C**
 
@@ -72,7 +108,7 @@ The "show the problem, give the fix, compare the results" ad is PAS with a befor
 **One upgrade has evidence.** Ads showing the *steps* of a change were more believable than plain before/after ads, except when people wanted instant results. Yet in 250 weight-loss ads, 36% used before/after and 0.8% showed the steps ([Cian, Longoni & Krishna 2020](https://journals.sagepub.com/doi/abs/10.1177/0022243720904758)). **B**
 → Animation can show the inside of the change. That is this format's edge.
 
-**Default shape, 25-40 s**
+**Shape for an explainer without a test, 25-40 s.** For challenge videos use the five beats in section 2.
 
 | Time | Beat | Job |
 |---|---|---|
@@ -83,7 +119,7 @@ The "show the problem, give the fix, compare the results" ad is PAS with a befor
 | 25-32 s | The trick that solves it, your peak shot | Pay it off |
 | last 2 s | Half a sentence that the first line completes | Loop |
 
-## 4. Myths not to build on
+## 5. Myths not to build on
 
 - **"Unfinished things stick in memory" (Zeigarnik).** A 2025 meta-analysis found no memory advantage. People do tend to *resume* what they started ([Ghibellini & Meier](https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html)), which is a better reason for open questions.
 - **"Cliffhangers always keep people watching."** In a 133-person video study they raised arousal but not enjoyment or intention to continue ([Wirz](https://folia.unifr.ch/global/documents/319990)). Always pay off.
@@ -91,11 +127,15 @@ The "show the problem, give the fix, compare the results" ad is PAS with a befor
 - **"Losses hurt twice as much as gains."** The size and reliability of loss aversion are disputed ([2025 re-analysis](https://ideas.repec.org/a/eee/joepsy/v107y2025ics0167487025000133.html)).
 - **"The attention span is X seconds."** No source for this was checked. Don't quote one.
 
-## 5. Lines not to cross
+## 6. Lines not to cross
 
 Persuasion here means making true things impossible to ignore. No false claims, no hook the video doesn't answer, no health scares, no pretending animation is footage.
 
-## 6. Reading the numbers
+- **Every "pro" or "expert" claim needs a real source** for what those people actually do.
+- **Always show the answer in the video.** YouTube's policy bans titles and thumbnails promising something the video does not include ([Help](https://support.google.com/youtube/answer/2801973)). "Answer in the comments" also feels like a cheat.
+- **Vary the videos.** What costs monetization is mass-produced, templated content. Third-party guides agree that an AI voice alone does not ([example](https://narrationbox.com/blog/youtube-ai-voice-policy-explained-clearly)); the official page was not readable here. Puzzle channels that swap the picture and keep everything else are the obvious risk, so change the setting, format and look each time. Recording your own voice helps show it is your work.
+
+## 7. Reading the numbers
 
 YouTube does not publish cut-offs, so compare with your own last ten Shorts. Third-party guides suggest 70-90% viewed is strong. **C**
 
@@ -106,10 +146,14 @@ YouTube does not publish cut-offs, so compare with your own last ten Shorts. Thi
 | Slow leak in the middle | No open question, or one long shot | Add a question or split the longest line |
 | Drop in the last 3 s | It sounds finished | Cut the outro and loop |
 | Average watched above 100% | Replays | Do that again |
+| Good retention, few comments | Nothing to boast about | Ask for their score, not the answer: "First try, or did you need the clue?" |
+| Drop right after the reveal | They were wrong and left | Soften the miss, bring the second round forward |
 
 Change one thing per test, or you won't know what worked.
 
-## 7. Audit of the first three Shorts
+## 8. Audit of the first three Shorts
+
+Made before the challenge trigger. None of them asks the viewer to do anything, which is a bigger gap than the faults below.
 
 Measured from the finished files.
 

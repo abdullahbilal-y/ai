@@ -1,10 +1,11 @@
 """Music + sound design + narration -> -14 LUFS master, built on the explainer-video skill's mixer.
-usage: mix.py <id> <workdir>   (needs EXPLAINER_ROOT)"""
+usage: mix.py <id> <workdir> [novoice]   (needs EXPLAINER_ROOT)
+novoice writes <id>.novoice.wav: music and effects only, to lay under your own recording in an editor."""
 import os, sys, json, numpy as np, subprocess, pathlib
 sys.path.insert(0, os.environ['EXPLAINER_ROOT'] + '/core/audio')
 import mix_master as mm, synth_audio as sa
 from scipy import signal
-SR=sa.SR; vid,wd=sys.argv[1:3]; meta=json.load(open(f'{wd}/{vid}.events.json')); D=meta['duration']
+SR=sa.SR; vid,wd=sys.argv[1:3]; VO='novoice' not in sys.argv[3:]; tag='mix' if VO else 'novoice'; meta=json.load(open(f'{wd}/{vid}.events.json')); D=meta['duration']
 def bp(x,a,b,o=2): B,A=signal.butter(o,[a/(SR/2),b/(SR/2)],btype='band'); return signal.lfilter(B,A,x)
 def lp(x,a,o=2): B,A=signal.butter(o,a/(SR/2)); return signal.lfilter(B,A,x)
 def n(d): return int(d*SR)
@@ -58,5 +59,5 @@ def duck(voice,total,duck_db=-9.0):
     env[:v]=1-np.clip(s*1.25,0,1)*(1-10**(duck_db/20)); return env
 mm.compute_ducking_envelope=duck; mm.synth_sfx=sfx; mm.synth_bgm=bgm; root=pathlib.Path(__file__).resolve().parents[1]
 ev=[dict(e,gain=e['gain']*.62) for e in meta['events']]
-r=mm.build_master_mix(D,f'{wd}/{vid}.full.wav',bgm_style='custom',bgm_gain=.36,events=ev,voice_path=str(root/f'src/assets/voice_{vid}.wav'),voice_offset=0.0)
-subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f'{wd}/{vid}.full.wav','-t',f'{D:.4f}',f'{wd}/{vid}.mix.wav'],check=True); print(vid,r['sfxCount'],'sfx')
+r=mm.build_master_mix(D,f'{wd}/{vid}.{tag}.full.wav',bgm_style='custom',bgm_gain=.36,events=ev,voice_path=str(root/f'src/assets/voice_{vid}.wav') if VO else None,voice_offset=0.0)
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f'{wd}/{vid}.{tag}.full.wav','-t',f'{D:.4f}',f'{wd}/{vid}.{tag}.wav'],check=True); print(vid,r['sfxCount'],'sfx')

@@ -1,8 +1,8 @@
-"""Rank ideas in scores.json (0-3 per test) and show how fragile the ranking is.
+"""Rank ideas in formats.json (0-3 per test) and show how fragile the ranking is.
 usage: python3 score.py [file.json]"""
 import json, random, sys, pathlib
-d = json.load(open(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).with_name("scores.json")))
-W, G = d["weights"], d["genres"]
+d = json.load(open(sys.argv[1] if len(sys.argv) > 1 else pathlib.Path(__file__).with_name("formats.json")))
+W, G = d["weights"], d["ideas"]
 top = 3 * sum(W.values())
 def total(s, w): return sum(w[k] * s[k] for k in w)
 rng, N = random.Random(1), 20000
