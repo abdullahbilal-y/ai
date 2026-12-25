@@ -8,7 +8,7 @@
 | 2 | **Split-second machines**: what happens inside, in slow motion | `airbag` | "In a crash, your airbag has to beat your face to the steering wheel." |
 | 3 | **Space "what if"**: one continuous fall with a live depth counter | `jupiter` | "If you jumped into Jupiter, you would never hit the ground." |
 
-> **Current direction:** the channel is built on a trigger, not a topic: *"let's see if I can do this."* Each Short is a ladder of three questions with instant answers. The structure and a full script are in [`formats.md`](../.claude/skills/shorts-psychology/formats.md); the psychology is in [`lessons.md`](../.claude/skills/shorts-psychology/lessons.md). The three pilots and the niche ranking below came first and are kept as background. **The pilots use an AI voice, so re-record them before publishing.**
+> **Current direction:** *"Your instinct is wrong."* The viewer is dropped into a tense situation and watches their own choices fail. First episode: `lake`. The genre is in [`formats.md`](../.claude/skills/shorts-psychology/formats.md), the psychology in [`lessons.md`](../.claude/skills/shorts-psychology/lessons.md). The three pilots below came first and are kept as background. **They use an AI voice, so re-record them before publishing.**
 
 ## How the pilot niches were picked (superseded)
 
@@ -61,6 +61,6 @@ python tools/record.py giraffe my-recording.m4a <models_dir>   # captions and an
 python tools/mix.py giraffe out novoice                        # optional: music and effects only, for your own editor
 ```
 
-Run `record.py` before rendering, because the video length follows your recording. It lists any line it could not hear, and refuses a recording that doesn't match the script. It needs only the speech-recognition model, not the AI voice.
+Run `record.py` before rendering, because the video length follows your recording. For a script with no recording yet, `tools/pace.py <id>` estimates the timing (no AI voice), and `mix.py <id> out novoice` makes the soundtrack. `record.py` lists any line it could not hear, and refuses a recording that doesn't match the script. It needs only the speech-recognition model, not the AI voice.
 
 To change the pilots' AI narration, edit `src/scripts.json` and run `tools/voice.py <id> <models_dir>` (the folder with the Kokoro files and the sherpa-onnx Parakeet 110m model in `asr/`). Animation follows the new word timings, but words used as cues in the page must still exist.

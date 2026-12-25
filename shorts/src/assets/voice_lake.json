@@ -1,0 +1,835 @@
+{
+"dur": 43.597,
+"lines": [
+{
+"k": "hook",
+"s": 0.0,
+"e": 4.653,
+"text": "Your car just went into a lake. You've got about a minute. What do you do?"
+},
+{
+"k": "door",
+"s": 5.003,
+"e": 9.226,
+"text": "You grab the door. It won't move. The water outside is holding it shut."
+},
+{
+"k": "rew1",
+"s": 9.676,
+"e": 10.046,
+"text": "Rewind."
+},
+{
+"k": "smart",
+"s": 10.396,
+"e": 15.349,
+"text": "You're smarter than that. You know the trick. Let the car fill up, then the door opens."
+},
+{
+"k": "fail",
+"s": 15.699,
+"e": 20.174,
+"text": "Now you're on the bottom, in the dark, on your last breath. That trick drowns people."
+},
+{
+"k": "rew2",
+"s": 20.674,
+"e": 21.787,
+"text": "Rewind. Last try."
+},
+{
+"k": "pro",
+"s": 22.087,
+"e": 25.229,
+"text": "Seatbelt. Window. Out. While the car's still floating."
+},
+{
+"k": "stuck",
+"s": 25.679,
+"e": 29.886,
+"text": "But what if the window's stuck? Look at the glass. Where do you hit it?"
+},
+{
+"k": "mid",
+"s": 30.986,
+"e": 32.975,
+"text": "The middle? That's where most people aim."
+},
+{
+"k": "corner",
+"s": 33.325,
+"e": 35.866,
+"text": "It's here. The bottom corner, at the front."
+},
+{
+"k": "ten",
+"s": 36.816,
+"e": 41.129,
+"text": "Only ten percent of people picked that spot. If you did, you're one of them."
+},
+{
+"k": "end",
+"s": 41.429,
+"e": 43.347,
+"text": "If not, now you know. Ready?"
+}
+],
+"words": [
+{
+"w": "Your",
+"s": 0.0,
+"e": 0.239,
+"line": "hook"
+},
+{
+"w": "car",
+"s": 0.239,
+"e": 0.472,
+"line": "hook"
+},
+{
+"w": "just",
+"s": 0.472,
+"e": 0.711,
+"line": "hook"
+},
+{
+"w": "went",
+"s": 0.711,
+"e": 0.95,
+"line": "hook"
+},
+{
+"w": "into",
+"s": 0.95,
+"e": 1.3,
+"line": "hook"
+},
+{
+"w": "a",
+"s": 1.3,
+"e": 1.518,
+"line": "hook"
+},
+{
+"w": "lake.",
+"s": 1.518,
+"e": 1.764,
+"line": "hook"
+},
+{
+"w": "You've",
+"s": 2.028,
+"e": 2.282,
+"line": "hook"
+},
+{
+"w": "got",
+"s": 2.282,
+"e": 2.514,
+"line": "hook"
+},
+{
+"w": "about",
+"s": 2.514,
+"e": 2.871,
+"line": "hook"
+},
+{
+"w": "a",
+"s": 2.871,
+"e": 3.089,
+"line": "hook"
+},
+{
+"w": "minute.",
+"s": 3.089,
+"e": 3.459,
+"line": "hook"
+},
+{
+"w": "What",
+"s": 3.723,
+"e": 3.963,
+"line": "hook"
+},
+{
+"w": "do",
+"s": 3.963,
+"e": 4.188,
+"line": "hook"
+},
+{
+"w": "you",
+"s": 4.188,
+"e": 4.42,
+"line": "hook"
+},
+{
+"w": "do?",
+"s": 4.42,
+"e": 4.653,
+"line": "hook"
+},
+{
+"w": "You",
+"s": 5.003,
+"e": 5.235,
+"line": "door"
+},
+{
+"w": "grab",
+"s": 5.235,
+"e": 5.475,
+"line": "door"
+},
+{
+"w": "the",
+"s": 5.475,
+"e": 5.707,
+"line": "door"
+},
+{
+"w": "door.",
+"s": 5.707,
+"e": 5.953,
+"line": "door"
+},
+{
+"w": "It",
+"s": 6.217,
+"e": 6.443,
+"line": "door"
+},
+{
+"w": "won't",
+"s": 6.443,
+"e": 6.689,
+"line": "door"
+},
+{
+"w": "move.",
+"s": 6.689,
+"e": 6.935,
+"line": "door"
+},
+{
+"w": "The",
+"s": 7.199,
+"e": 7.432,
+"line": "door"
+},
+{
+"w": "water",
+"s": 7.432,
+"e": 7.788,
+"line": "door"
+},
+{
+"w": "outside",
+"s": 7.788,
+"e": 8.159,
+"line": "door"
+},
+{
+"w": "is",
+"s": 8.159,
+"e": 8.384,
+"line": "door"
+},
+{
+"w": "holding",
+"s": 8.384,
+"e": 8.754,
+"line": "door"
+},
+{
+"w": "it",
+"s": 8.754,
+"e": 8.98,
+"line": "door"
+},
+{
+"w": "shut.",
+"s": 8.98,
+"e": 9.226,
+"line": "door"
+},
+{
+"w": "Rewind.",
+"s": 9.676,
+"e": 10.046,
+"line": "rew1"
+},
+{
+"w": "You're",
+"s": 10.396,
+"e": 10.649,
+"line": "smart"
+},
+{
+"w": "smarter",
+"s": 10.649,
+"e": 11.02,
+"line": "smart"
+},
+{
+"w": "than",
+"s": 11.02,
+"e": 11.259,
+"line": "smart"
+},
+{
+"w": "that.",
+"s": 11.259,
+"e": 11.506,
+"line": "smart"
+},
+{
+"w": "You",
+"s": 11.77,
+"e": 12.002,
+"line": "smart"
+},
+{
+"w": "know",
+"s": 12.002,
+"e": 12.241,
+"line": "smart"
+},
+{
+"w": "the",
+"s": 12.241,
+"e": 12.474,
+"line": "smart"
+},
+{
+"w": "trick.",
+"s": 12.474,
+"e": 12.727,
+"line": "smart"
+},
+{
+"w": "Let",
+"s": 12.991,
+"e": 13.223,
+"line": "smart"
+},
+{
+"w": "the",
+"s": 13.223,
+"e": 13.456,
+"line": "smart"
+},
+{
+"w": "car",
+"s": 13.456,
+"e": 13.688,
+"line": "smart"
+},
+{
+"w": "fill",
+"s": 13.688,
+"e": 13.927,
+"line": "smart"
+},
+{
+"w": "up,",
+"s": 13.927,
+"e": 14.16,
+"line": "smart"
+},
+{
+"w": "then",
+"s": 14.274,
+"e": 14.514,
+"line": "smart"
+},
+{
+"w": "the",
+"s": 14.514,
+"e": 14.746,
+"line": "smart"
+},
+{
+"w": "door",
+"s": 14.746,
+"e": 14.985,
+"line": "smart"
+},
+{
+"w": "opens.",
+"s": 14.985,
+"e": 15.349,
+"line": "smart"
+},
+{
+"w": "Now",
+"s": 15.699,
+"e": 15.931,
+"line": "fail"
+},
+{
+"w": "you're",
+"s": 15.931,
+"e": 16.185,
+"line": "fail"
+},
+{
+"w": "on",
+"s": 16.185,
+"e": 16.41,
+"line": "fail"
+},
+{
+"w": "the",
+"s": 16.41,
+"e": 16.642,
+"line": "fail"
+},
+{
+"w": "bottom,",
+"s": 16.642,
+"e": 17.013,
+"line": "fail"
+},
+{
+"w": "in",
+"s": 17.127,
+"e": 17.353,
+"line": "fail"
+},
+{
+"w": "the",
+"s": 17.353,
+"e": 17.585,
+"line": "fail"
+},
+{
+"w": "dark,",
+"s": 17.585,
+"e": 17.831,
+"line": "fail"
+},
+{
+"w": "on",
+"s": 17.946,
+"e": 18.171,
+"line": "fail"
+},
+{
+"w": "your",
+"s": 18.171,
+"e": 18.41,
+"line": "fail"
+},
+{
+"w": "last",
+"s": 18.41,
+"e": 18.65,
+"line": "fail"
+},
+{
+"w": "breath.",
+"s": 18.65,
+"e": 18.91,
+"line": "fail"
+},
+{
+"w": "That",
+"s": 19.174,
+"e": 19.413,
+"line": "fail"
+},
+{
+"w": "trick",
+"s": 19.413,
+"e": 19.66,
+"line": "fail"
+},
+{
+"w": "drowns",
+"s": 19.66,
+"e": 19.913,
+"line": "fail"
+},
+{
+"w": "people.",
+"s": 19.913,
+"e": 20.174,
+"line": "fail"
+},
+{
+"w": "Rewind.",
+"s": 20.674,
+"e": 21.044,
+"line": "rew2"
+},
+{
+"w": "Last",
+"s": 21.308,
+"e": 21.548,
+"line": "rew2"
+},
+{
+"w": "try.",
+"s": 21.548,
+"e": 21.787,
+"line": "rew2"
+},
+{
+"w": "Seatbelt.",
+"s": 22.087,
+"e": 22.472,
+"line": "pro"
+},
+{
+"w": "Window.",
+"s": 22.736,
+"e": 23.106,
+"line": "pro"
+},
+{
+"w": "Out.",
+"s": 23.37,
+"e": 23.609,
+"line": "pro"
+},
+{
+"w": "While",
+"s": 23.873,
+"e": 24.12,
+"line": "pro"
+},
+{
+"w": "the",
+"s": 24.12,
+"e": 24.352,
+"line": "pro"
+},
+{
+"w": "car's",
+"s": 24.352,
+"e": 24.599,
+"line": "pro"
+},
+{
+"w": "still",
+"s": 24.599,
+"e": 24.845,
+"line": "pro"
+},
+{
+"w": "floating.",
+"s": 24.845,
+"e": 25.229,
+"line": "pro"
+},
+{
+"w": "But",
+"s": 25.679,
+"e": 25.911,
+"line": "stuck"
+},
+{
+"w": "what",
+"s": 25.911,
+"e": 26.151,
+"line": "stuck"
+},
+{
+"w": "if",
+"s": 26.151,
+"e": 26.376,
+"line": "stuck"
+},
+{
+"w": "the",
+"s": 26.376,
+"e": 26.608,
+"line": "stuck"
+},
+{
+"w": "window's",
+"s": 26.608,
+"e": 26.986,
+"line": "stuck"
+},
+{
+"w": "stuck?",
+"s": 26.986,
+"e": 27.239,
+"line": "stuck"
+},
+{
+"w": "Look",
+"s": 27.503,
+"e": 27.743,
+"line": "stuck"
+},
+{
+"w": "at",
+"s": 27.743,
+"e": 27.968,
+"line": "stuck"
+},
+{
+"w": "the",
+"s": 27.968,
+"e": 28.2,
+"line": "stuck"
+},
+{
+"w": "glass.",
+"s": 28.2,
+"e": 28.454,
+"line": "stuck"
+},
+{
+"w": "Where",
+"s": 28.718,
+"e": 28.964,
+"line": "stuck"
+},
+{
+"w": "do",
+"s": 28.964,
+"e": 29.189,
+"line": "stuck"
+},
+{
+"w": "you",
+"s": 29.189,
+"e": 29.422,
+"line": "stuck"
+},
+{
+"w": "hit",
+"s": 29.422,
+"e": 29.654,
+"line": "stuck"
+},
+{
+"w": "it?",
+"s": 29.654,
+"e": 29.886,
+"line": "stuck"
+},
+{
+"w": "The",
+"s": 30.986,
+"e": 31.218,
+"line": "mid"
+},
+{
+"w": "middle?",
+"s": 31.218,
+"e": 31.479,
+"line": "mid"
+},
+{
+"w": "That's",
+"s": 31.743,
+"e": 31.996,
+"line": "mid"
+},
+{
+"w": "where",
+"s": 31.996,
+"e": 32.243,
+"line": "mid"
+},
+{
+"w": "most",
+"s": 32.243,
+"e": 32.482,
+"line": "mid"
+},
+{
+"w": "people",
+"s": 32.482,
+"e": 32.735,
+"line": "mid"
+},
+{
+"w": "aim.",
+"s": 32.735,
+"e": 32.975,
+"line": "mid"
+},
+{
+"w": "It's",
+"s": 33.325,
+"e": 33.564,
+"line": "corner"
+},
+{
+"w": "here.",
+"s": 33.564,
+"e": 33.811,
+"line": "corner"
+},
+{
+"w": "The",
+"s": 34.075,
+"e": 34.307,
+"line": "corner"
+},
+{
+"w": "bottom",
+"s": 34.307,
+"e": 34.671,
+"line": "corner"
+},
+{
+"w": "corner,",
+"s": 34.671,
+"e": 35.041,
+"line": "corner"
+},
+{
+"w": "at",
+"s": 35.155,
+"e": 35.381,
+"line": "corner"
+},
+{
+"w": "the",
+"s": 35.381,
+"e": 35.613,
+"line": "corner"
+},
+{
+"w": "front.",
+"s": 35.613,
+"e": 35.866,
+"line": "corner"
+},
+{
+"w": "Only",
+"s": 36.816,
+"e": 37.165,
+"line": "ten"
+},
+{
+"w": "ten",
+"s": 37.165,
+"e": 37.398,
+"line": "ten"
+},
+{
+"w": "percent",
+"s": 37.398,
+"e": 37.768,
+"line": "ten"
+},
+{
+"w": "of",
+"s": 37.768,
+"e": 37.993,
+"line": "ten"
+},
+{
+"w": "people",
+"s": 37.993,
+"e": 38.247,
+"line": "ten"
+},
+{
+"w": "picked",
+"s": 38.247,
+"e": 38.61,
+"line": "ten"
+},
+{
+"w": "that",
+"s": 38.61,
+"e": 38.85,
+"line": "ten"
+},
+{
+"w": "spot.",
+"s": 38.85,
+"e": 39.096,
+"line": "ten"
+},
+{
+"w": "If",
+"s": 39.36,
+"e": 39.585,
+"line": "ten"
+},
+{
+"w": "you",
+"s": 39.585,
+"e": 39.818,
+"line": "ten"
+},
+{
+"w": "did,",
+"s": 39.818,
+"e": 40.057,
+"line": "ten"
+},
+{
+"w": "you're",
+"s": 40.171,
+"e": 40.425,
+"line": "ten"
+},
+{
+"w": "one",
+"s": 40.425,
+"e": 40.657,
+"line": "ten"
+},
+{
+"w": "of",
+"s": 40.657,
+"e": 40.882,
+"line": "ten"
+},
+{
+"w": "them.",
+"s": 40.882,
+"e": 41.129,
+"line": "ten"
+},
+{
+"w": "If",
+"s": 41.429,
+"e": 41.654,
+"line": "end"
+},
+{
+"w": "not,",
+"s": 41.654,
+"e": 41.894,
+"line": "end"
+},
+{
+"w": "now",
+"s": 42.008,
+"e": 42.24,
+"line": "end"
+},
+{
+"w": "you",
+"s": 42.24,
+"e": 42.473,
+"line": "end"
+},
+{
+"w": "know.",
+"s": 42.473,
+"e": 42.719,
+"line": "end"
+},
+{
+"w": "Ready?",
+"s": 42.983,
+"e": 43.347,
+"line": "end"
+}
+]
+}

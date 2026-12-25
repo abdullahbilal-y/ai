@@ -33,8 +33,30 @@ def sfx(kind,seed=42,pan=0.):
         t=T(4.2); a=bp(R.standard_normal(len(t)),180,900)*(.7+.3*np.sin(2*np.pi*.8*t)); b=bp(R.standard_normal(len(t)),260,1300)*(.7+.3*np.sin(2*np.pi*.7*t+2)); return np.stack([a,b],-1)*(np.sin(np.pi*np.minimum(t/4.2,1))**.7)[:,None]*.34
     if kind=='thunder':
         t=T(2.2); x=lp(R.standard_normal(len(t)),420,2); return st(np.tanh(5*x*np.exp(-t*1.7)*(.6+.4*np.sin(2*np.pi*5*t)*np.exp(-t)))*.5+bp(R.standard_normal(len(t)),900,6000)*np.exp(-t*26)*.4,.8)
+    if kind=='splash':
+        t=T(2.0); x=R.standard_normal(len(t)); return st(np.tanh(1.5*(lp(x,1500)*np.exp(-t*4.5)*1.5+bp(R.standard_normal(len(t)),1800,9000)*np.minimum(t*14,1)*np.exp(-t*2.6)*.8+np.sin(2*np.pi*(40+70*np.exp(-t*14))*t)*np.exp(-t*6)))*.55,.8)
+    if kind=='bubbles':
+        t=T(1.9); g=np.zeros(len(t))
+        for _ in range(24):
+            i=int(R.uniform(0,.86)*len(t)); L=min(n(R.uniform(.04,.10)),len(t)-i); q=np.arange(L)/SR; f=R.uniform(280,900); g[i:i+L]+=R.uniform(.3,1)*np.sin(2*np.pi*(f*q+f*4.5*q*q))*np.sin(np.pi*q/q[-1])
+        return st(g*.26,.7)
+    if kind=='thud':
+        t=T(.35); return st(np.tanh(2*(np.sin(2*np.pi*(62+70*np.exp(-t*40))*t)*np.exp(-t*16)+lp(R.standard_normal(len(t)),700)*np.exp(-t*30)*.8))*.6)
+    if kind=='clunk':
+        t=T(.5); return st(sum(np.sin(2*np.pi*f*t)*np.exp(-t*d)*g for f,d,g in ((410,18,.5),(1180,26,.35),(2310,34,.2),(95,14,.8)))*.6,.4)
+    if kind=='click':
+        t=T(.16); k=lambda a: bp(R.standard_normal(len(t)),1500,7000)*np.exp(-np.maximum(t-a,0)*140)*(t>=a); return st((k(0)+.8*k(.055))*.9)
+    if kind=='creak':
+        t=T(.9); f=120+45*np.sin(2*np.pi*1.7*t)+20*np.sin(2*np.pi*6*t); return st(bp(signal.sawtooth(2*np.pi*np.cumsum(f)/SR)*(.5+.5*np.sin(2*np.pi*23*t)),200,2600)*np.sin(np.pi*t/.9)*.42,.5)
+    if kind=='motor':
+        t=T(.75); return st((signal.sawtooth(2*np.pi*(150+40*np.minimum(t*5,1))*t)*.12+bp(R.standard_normal(len(t)),500,2500)*.10)*np.minimum(t*20,1)*np.minimum((.75-t)*14,1).clip(0),.3)
+    if kind=='glass':
+        t=T(1.5); g=np.zeros(len(t))
+        for _ in range(70):
+            i=int(R.uniform(0,1)**2.2*.8*len(t)); L=min(n(.12),len(t)-i); q=np.arange(L)/SR; g[i:i+L]+=R.uniform(.2,.8)*np.sin(2*np.pi*R.uniform(2600,9000)*q)*np.exp(-q*R.uniform(35,90))
+        return st(np.tanh(1.5*(g*.5+bp(R.standard_normal(len(t)),2500,12000)*np.exp(-t*16)*1.1))*.5,.8)
     return base(kind,seed,pan)
-CH=dict(giraffe=([[57,60,64],[53,57,60],[60,64,67],[55,59,62]],16,.9),airbag=([[52,55,59],[52,55,59],[48,52,55],[50,54,57]],18,1.1),jupiter=([[50,53,57],[46,50,53],[53,57,60],[48,52,55]],16,.6))[vid]
+CH=dict(lake=([[50,53,57],[46,50,53],[48,52,55],[45,49,52]],20,1.0),giraffe=([[57,60,64],[53,57,60],[60,64,67],[55,59,62]],16,.9),airbag=([[52,55,59],[52,55,59],[48,52,55],[50,54,57]],18,1.1),jupiter=([[50,53,57],[46,50,53],[53,57,60],[48,52,55]],16,.6))[vid]
 def bgm(style,dur,seed=7):
     """Loop-aligned beat: a whole number of bars spans the video so it restarts seamlessly."""
     chords,bars,drv=CH; bar=D/bars; step=bar/16; N=n(D); L=np.zeros(N+SR*2); Rr=np.zeros(N+SR*2); R=np.random.default_rng(3); hz=lambda m:440*2**((m-69)/12)

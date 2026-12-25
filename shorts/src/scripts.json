@@ -29,5 +29,17 @@
   ["liquid","Keep falling, and the gas gets so thick, it slowly becomes a liquid. No splash. No surface.",0.25],
   ["metal","Deeper still, hydrogen is squeezed so hard, it turns into liquid metal. This is what powers Jupiter's giant magnetic field.",0.25],
   ["core","And at the very bottom? A fuzzy, half-dissolved core, hotter than the surface of the sun.",0.25],
-  ["end","So, no landing. Which means,",0.0]]}
-}
+  ["end","So, no landing. Which means,",0.0]]},
+ "lake": {"pace":0.88,"lines":[
+  ["hook","Your car just went into a lake. You've got about a minute. What do you do?",0.35],
+  ["door","You grab the door. It won't move. The water outside is holding it shut.",0.45],
+  ["rew1","Rewind.",0.35],
+  ["smart","You're smarter than that. You know the trick. Let the car fill up, then the door opens.",0.35],
+  ["fail","Now you're on the bottom, in the dark, on your last breath. That trick drowns people.",0.5],
+  ["rew2","Rewind. Last try.",0.3],
+  ["pro","Seatbelt. Window. Out. While the car's still floating.",0.45],
+  ["stuck","But what if the window's stuck? Look at the glass. Where do you hit it?",1.1],
+  ["mid","The middle? That's where most people aim.",0.35],
+  ["corner","It's here. The bottom corner, at the front.",0.95],
+  ["ten","Only ten percent of people picked that spot. If you did, you're one of them.",0.3],
+  ["end","If not, now you know. Ready?",0.25]]}}

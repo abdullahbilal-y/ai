@@ -33,19 +33,19 @@ Do not save the strongest word for the end of the first sentence.
 - **"Impossible" can backfire.** On hard tasks the effect *reverses*: people assume they are worse than others ([replicated 2022, 756 people](https://cambridge.org/core/services/aop-cambridge-core/content/view/3FA56FE11BABF1005793F0FBD243EC80/S1930297500009189a.pdf/both-better-and-worse-than-others-depending-on-difficultyreplication-and-extensions-of-krugers-1999-above-and-below-averageeffects.pdf)). **A**
   → **It must look easy and be hard.** Familiar object, simple question, surprising answer.
 - **Failing makes people tune out.** In five studies (1,674 people), being told they were wrong bruised the ego and they learned *less*. They learned fine from *other people's* mistakes ([Eskreis-Winkler & Fishbach 2019](https://pubmed.ncbi.nlm.nih.gov/31702452/)). **A**
-  → Make missing it normal ("two in three said nitrogen"), and let everyone back in at the next level.
+  → Make missing it normal (everyone grabs the door), and let everyone back in with a rewind.
 - **There is no magic difficulty.** Some studies find a sweet spot, one suggesting about 70% success ([2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8482356)); a pre-registered one found none ([2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9890114)). **B**, mixed.
 - **Near-misses are overrated.** The slot-machine finding that "almost winning" keeps people playing has failed to replicate ([2019](https://www.ualberta.ca/science/science-news/2019/september/gambling-behaviour-near-misses)). **B**
 
 No study found tests "only experts know this" as a video hook. That part is a well-supported bet, not a fact.
 
-**Hint, don't ask.** "Are you an expert?" invites "no". "This one beat nine in ten" lets them cast themselves. In 46,605 brand TikTok hooks, curiosity and urgency did better than speaking directly to the viewer ([preprint](https://sciety.org/articles/activity/10.31235/osf.io/rj2mz_v1), correlation only). **C**
+**Hint, don't ask.** "Are you an expert?" invites "no". "You know the trick" lets them cast themselves. In 46,605 brand TikTok hooks, curiosity and urgency did better than speaking directly to the viewer ([preprint](https://sciety.org/articles/activity/10.31235/osf.io/rj2mz_v1), correlation only). **C**
 
 **Instant feedback**
 
 - **Rewards work best straight away.** In five experiments, an immediate bonus kept almost 20% more people going than a delayed one, even after the bonus stopped ([Woolley & Fishbach 2018](https://news.cornell.edu/stories/2018/06/its-about-time-immediate-rewards-boost-motivation)), and a [2022 follow-up](https://pmc.ncbi.nlm.nih.gov/articles/PMC9150741) agreed. **B**, for tasks, not videos.
 - **But "correct!" ends curiosity.** Across ten experiments, telling people they were right wiped out nearly all their wish to know more. Learning they were *wrong* raised it, most of all when they had been sure ([Metcalfe 2023](https://research.tilburguniversity.edu/en/publications/curiosity-the-effects-of-feedback-and-confidence-on-the-desire-to/)). **A**
-  → Give the answer fast, then open the next question in the same breath. Choose questions people are confidently wrong about.
+  → Show the choice fail at once, then rewind straight into the next try. Choose situations people are confidently wrong about.
 
 **Rising levels**
 
@@ -54,7 +54,7 @@ No study found tests "only experts know this" as a video hook. That part is a we
   → Show the whole ladder from the first frame, and light a step early.
 - **Easy first is sensible, not proven.** Results on question order are mixed. The stronger reason is above: failing early makes people tune out.
 
-**The ladder:** question, short count, answer, title, next question at once. Three levels, each harder and stranger. The full structure and a script are in `formats.md`.
+**The ladder is three tries at one situation:** the instinct, the clever mistake, then what experts do. Never a list of questions. See `formats.md`.
 
 **Use true difficulty.** "Only 1% can solve this" is usually invented. Use titles, published numbers, or results from your own viewers.
 
@@ -113,7 +113,7 @@ The "show the problem, give the fix, compare the results" ad is PAS with a befor
 **One upgrade has evidence.** Ads showing the *steps* of a change were more believable than plain before/after ads, except when people wanted instant results. Yet in 250 weight-loss ads, 36% used before/after and 0.8% showed the steps ([Cian, Longoni & Krishna 2020](https://journals.sagepub.com/doi/abs/10.1177/0022243720904758)). **B**
 → Animation can show the inside of the change. That is this format's edge.
 
-**Shape for an explainer without a test, 25-40 s.** For challenge videos use the ladder in section 2.
+**Shape for an explainer without a test, 25-40 s.** For challenge videos use the three tries in `formats.md`.
 
 | Time | Beat | Job |
 |---|---|---|
