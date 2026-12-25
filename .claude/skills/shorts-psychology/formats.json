@@ -1,15 +1,15 @@
 {
-  "weights": {"looks_doable":3,"most_get_it_wrong":3,"open_to_the_end":3,"clear_when_muted":3,"provable_on_screen":2,"kind_when_you_miss":2,"variety":2,"demand":2,"brag_in_comments":1,"leaves_a_skill":1},
+  "weights": {"instant_self_check":3,"pulls_to_next_level":3,"looks_doable":3,"surprising_answer":3,"clear_when_muted":2,"kind_when_you_miss":2,"variety":2,"demand":2,"brag_in_comments":1,"true_number_exists":1},
   "ideas": {
-    "Predict what happens":     {"looks_doable":3,"most_get_it_wrong":3,"open_to_the_end":3,"clear_when_muted":3,"provable_on_screen":3,"kind_when_you_miss":2,"variety":3,"demand":1,"brag_in_comments":2,"leaves_a_skill":2},
-    "See what the trained see": {"looks_doable":3,"most_get_it_wrong":3,"open_to_the_end":3,"clear_when_muted":2,"provable_on_screen":2,"kind_when_you_miss":3,"variety":3,"demand":1,"brag_in_comments":3,"leaves_a_skill":3},
-    "Spot the mistake":         {"looks_doable":3,"most_get_it_wrong":2,"open_to_the_end":2,"clear_when_muted":3,"provable_on_screen":2,"kind_when_you_miss":2,"variety":3,"demand":1,"brag_in_comments":2,"leaves_a_skill":3},
-    "Your eyes are lying":      {"looks_doable":3,"most_get_it_wrong":3,"open_to_the_end":2,"clear_when_muted":3,"provable_on_screen":2,"kind_when_you_miss":3,"variety":2,"demand":2,"brag_in_comments":1,"leaves_a_skill":0},
-    "You do this without knowing":{"looks_doable":3,"most_get_it_wrong":3,"open_to_the_end":2,"clear_when_muted":2,"provable_on_screen":2,"kind_when_you_miss":3,"variety":2,"demand":1,"brag_in_comments":1,"leaves_a_skill":3},
-    "Decide in five seconds":   {"looks_doable":3,"most_get_it_wrong":2,"open_to_the_end":2,"clear_when_muted":2,"provable_on_screen":1,"kind_when_you_miss":2,"variety":2,"demand":1,"brag_in_comments":2,"leaves_a_skill":3},
-    "Find the hidden object":   {"looks_doable":3,"most_get_it_wrong":1,"open_to_the_end":2,"clear_when_muted":3,"provable_on_screen":3,"kind_when_you_miss":1,"variety":1,"demand":2,"brag_in_comments":3,"leaves_a_skill":0},
-    "Trivia quiz":              {"looks_doable":2,"most_get_it_wrong":1,"open_to_the_end":2,"clear_when_muted":1,"provable_on_screen":3,"kind_when_you_miss":1,"variety":1,"demand":3,"brag_in_comments":3,"leaves_a_skill":1},
-    "Reaction or memory test":  {"looks_doable":3,"most_get_it_wrong":1,"open_to_the_end":2,"clear_when_muted":2,"provable_on_screen":1,"kind_when_you_miss":1,"variety":1,"demand":1,"brag_in_comments":3,"leaves_a_skill":1},
-    "Pro tip, no test":         {"looks_doable":2,"most_get_it_wrong":2,"open_to_the_end":1,"clear_when_muted":1,"provable_on_screen":2,"kind_when_you_miss":2,"variety":3,"demand":1,"brag_in_comments":0,"leaves_a_skill":3}
+    "Everyone's sure, almost everyone's wrong": {"instant_self_check":3,"pulls_to_next_level":3,"looks_doable":3,"surprising_answer":3,"clear_when_muted":2,"kind_when_you_miss":3,"variety":3,"demand":2,"brag_in_comments":3,"true_number_exists":3},
+    "What does this symbol mean?":   {"instant_self_check":3,"pulls_to_next_level":3,"looks_doable":3,"surprising_answer":2,"clear_when_muted":3,"kind_when_you_miss":2,"variety":2,"demand":1,"brag_in_comments":3,"true_number_exists":2},
+    "Can your body do this?":        {"instant_self_check":3,"pulls_to_next_level":2,"looks_doable":3,"surprising_answer":2,"clear_when_muted":3,"kind_when_you_miss":3,"variety":1,"demand":1,"brag_in_comments":3,"true_number_exists":2},
+    "Predict it, three rounds":      {"instant_self_check":3,"pulls_to_next_level":2,"looks_doable":3,"surprising_answer":3,"clear_when_muted":3,"kind_when_you_miss":2,"variety":3,"demand":1,"brag_in_comments":2,"true_number_exists":1},
+    "How many have you done?":       {"instant_self_check":3,"pulls_to_next_level":3,"looks_doable":3,"surprising_answer":1,"clear_when_muted":3,"kind_when_you_miss":3,"variety":3,"demand":1,"brag_in_comments":3,"true_number_exists":1},
+    "Do you know this word?":        {"instant_self_check":2,"pulls_to_next_level":3,"looks_doable":2,"surprising_answer":2,"clear_when_muted":3,"kind_when_you_miss":2,"variety":1,"demand":1,"brag_in_comments":2,"true_number_exists":3},
+    "Your senses, getting harder":   {"instant_self_check":3,"pulls_to_next_level":3,"looks_doable":3,"surprising_answer":1,"clear_when_muted":2,"kind_when_you_miss":2,"variety":1,"demand":2,"brag_in_comments":3,"true_number_exists":1},
+    "Plain trivia, getting harder":  {"instant_self_check":3,"pulls_to_next_level":3,"looks_doable":1,"surprising_answer":1,"clear_when_muted":1,"kind_when_you_miss":1,"variety":2,"demand":3,"brag_in_comments":3,"true_number_exists":3},
+    "One long riddle":               {"instant_self_check":2,"pulls_to_next_level":0,"looks_doable":2,"surprising_answer":3,"clear_when_muted":1,"kind_when_you_miss":1,"variety":2,"demand":2,"brag_in_comments":2,"true_number_exists":1},
+    "Would you spot what a pro spots?":{"instant_self_check":2,"pulls_to_next_level":1,"looks_doable":3,"surprising_answer":3,"clear_when_muted":2,"kind_when_you_miss":3,"variety":3,"demand":1,"brag_in_comments":2,"true_number_exists":1}
   }
 }

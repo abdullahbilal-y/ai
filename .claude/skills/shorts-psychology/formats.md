@@ -1,92 +1,110 @@
 # Challenge formats
 
-One trigger ("let's see if I can do this"), many formats and any topic.
+One trigger ("let's see if I can do this"), one structure (**the ladder**), any topic.
+
+## Two hard rules
+
+An idea that breaks either one is dropped, however good it looks.
+
+1. **Instant self-check.** The viewer knows within about two seconds, from the video alone, whether they got it. "85 people tried to draw this logo" fails: nobody can check that while watching.
+2. **The next level starts before the last one settles.** The answer and the next question belong in the same breath.
+
+## The ladder
+
+| Time | Beat | Example line |
+|---|---|---|
+| 0-2 s | Question one is already on screen. A three-step ladder sits at the side, top step glowing | "What's dry ice made of?" |
+| 2-4 s | Three options, short count | (silence) |
+| 4-8 s | Answer, how many missed it, their title, **straight into level two** | "Carbon dioxide. Two in three said nitrogen. Got it? You're sharp. Level two beats nine in ten." |
+| 8-18 s | Level two, same again | "Got both? That's rare." |
+| 18-30 s | Level three: hardest, strangest, best picture | "One person in forty-nine got this." |
+| Last line | Ask for their level, which loops into level one | "So, which level are you?" |
+
+**Rules for the levels**
+
+- **Level one must be gettable.** If the first question is one that only 5% know, 95% of viewers fail in the first five seconds. Aim for a third to a half getting it.
+- **Every level stands alone.** Someone who misses one can still win the next: "Missed it? The last one beats almost everybody, so you're still in this."
+- **Each level is harder *and* more surprising.** Harder alone feels like school.
+- **Three levels.** Try four only once three holds people to the end.
+- **Titles do the work.** "Sharp, Rare, Elite." Change them to suit the topic.
+
+## Percentages: three honest ways
+
+"Top 5%, top 1%, top 0.1%" is the right shape, but invented numbers are false claims, and commenters will say so. Use one of these:
+
+1. **Titles alone.** In a study of status levels, names like gold and silver worked with no numbers at all ([Drèze & Nunes 2009](https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Feeling-Superior-final-8-20-08.pdf)).
+2. **Published numbers.** `questions.csv` has 421 questions with the share who got each right and the wrong answer most people chose. Steam publishes the share of players with each [game achievement](https://store.steampowered.com/news/2488), some at 0.1%.
+3. **Your own viewers.** Ask which level they reached, then open a later video with "Only 4 in 100 of you reached level three." Nobody else can copy that number.
 
 ## Which formats fit best
 
-0-3 on ten tests. The scores are judgement calls. "First" is how often a format still won when every weight moved by up to half and any score could be off by one.
+0-3 on ten tests. Scores are judgement calls. "First" is how often a format still won when weights moved by up to half and any score could be off by one.
 
-| Format | What the viewer does | Score | First |
+| Format | Self-check | Score | First |
 |---|---|---|---|
-| **Predict what happens** | Guesses, then watches it play out | 58/66 | 42% |
-| **See what the trained see** | Looks at a scene and finds what a pro spots at once | 57/66 | 34% |
-| Your eyes are lying | Trusts their eyes, then sees the proof | 52/66 | 9% |
-| Spot the mistake | Finds what's wrong with a familiar thing | 51/66 | 8% |
-| You do this without knowing | Discovers a skill they already have | 50/66 | 5% |
-| Decide in five seconds | Chooses under pressure | 44/66 | 1% |
-| Find the hidden object | Searches | 44/66 | 0% |
-| Trivia quiz | Recalls | 38/66 | 0% |
-| Pro tip, no test | Just listens | 37/66 | 0% |
-| Reaction or memory test | Performs | 36/66 | 0% |
+| **Everyone's sure, almost everyone's wrong** | Answer appears | 62/66 | 73% |
+| What does this symbol mean? | Answer appears | 54/66 | 9% |
+| Predict it, three rounds | It plays out | 54/66 | 8% |
+| How many have you done? | They already know | 54/66 | 5% |
+| Can your body do this? | They try it on the spot | 51/66 | 3% |
+| Your senses, getting harder | They notice or they don't | 48/66 | 1% |
+| Would you spot what a pro spots? | Slow to confirm | 48/66 | 1% |
+| Do you know this word? | Easy to fool yourself | 46/66 | 1% |
+| Plain trivia, getting harder | Answer appears | 44/66 | 0% |
+| One long riddle | Only at the end | 36/66 | 0% |
 
-**Rotate the top five.** The first two are a near-tie. "This is what professionals do" scores low as a plain tip and high once the viewer must answer *before* hearing what the pro does.
+**Why the winner wins:** a question people don't know is trivia. A question they are *sure* about and get wrong is a story. Being confidently wrong is also what raises curiosity most (`lessons.md` section 2).
 
-**Demand is the weak spot.** In a sample of 4,685 *already trending* Shorts, quizzes had a median of about 1.1M views, riddles 472K and optical illusions 469K. All three gained views faster than the sample's median, but ranked 50th, 105th and 109th of 256 niches ([Veedio](https://www.veedio.co/data/best-youtube-shorts-niches), December 2026). The quiz channels that turned up are mid-sized, about 0.3-2.3M subscribers. No view data turned up for the top two formats.
+**"How many have you done?" needs no right answers.** Show a list, viewers count themselves, each list is rarer. Nobody fails, so it suits any fandom, hobby or life experience. Keep each list to four items or it can't be read in time.
 
-## The ten tests
+**Demand is only partly proven.** Among 4,685 already-trending Shorts, quizzes had a median of about 1.1M views, riddles 472K and illusions 469K ([Veedio](https://www.veedio.co/data/best-youtube-shorts-niches), December 2026). Nothing measured the ladder itself.
 
-| Weight 3 | Weight 2 | Weight 1 |
-|---|---|---|
-| Looks doable | Provable on screen | Worth bragging about in the comments |
-| Most people get it wrong | Kind when you miss | Leaves a real skill |
-| Open to the end | Can vary endlessly | |
-| Clear when muted | Evidence of demand | |
+## Ready-made levels
 
-## Hook lines
+From `questions.csv`. "Right" is from four options, so 25% is pure guessing: below that, people were actively fooled.
 
-Never the same shape twice in a row. Every one must be true.
+| Question | Right | Most said | Answer | Checked? |
+|---|---|---|---|---|
+| What's dry ice made of? | 31% | Nitrogen, 65% | Carbon dioxide | Common knowledge |
+| Capital of Australia? | 10% | Sydney, 53% | Canberra | Common knowledge |
+| What does the "op" in op-ed stand for? | 8% | Opinion, 88% | Opposite (the editorial page) | [Yes](https://en.wikipedia.org/wiki/Op-ed) |
+| First thing raced at Indianapolis Motor Speedway? | 2% | Cars, 71% | Gas balloons, June 1909 | [Yes](https://indianahistory.org/blog/balloons-over-indianapolis/) |
+| Brightest star in the night sky? | 35% | North Star, 45% | Sirius | Common knowledge |
+| First rap song to top the Billboard Hot 100? | 22% | U Can't Touch This, 53% | Ice Ice Baby | Not yet |
+| First arcade game ever released? | 6% | Pong, 67% | Computer Space | Not yet |
+| Tiger Woods' real first name? | 41% | Lionel, 41% | Eldrick | Not yet |
 
-| Angle | Example |
-|---|---|
-| The pro is already ahead | "A lifeguard would already be moving." |
-| The experts missed it | "20 of 24 radiologists missed what's in this scan." |
-| It looks too easy | "One of these bikes can't work. You've seen a thousand." |
-| Real failure rate | "85 people tried this. One got it right." |
-| Just the count | "You have three seconds." |
-| Your gut is wrong | "Pull this pedal back. Which way does the bike go?" |
-| You already can | "You do this on every bike ride, and you'd swear you don't." |
+**About these numbers:** US adults over 55, only 49 people per question ([Coane & Umanath 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7880974), CC BY 4.0). Each figure could be off by 10 points or more, and younger viewers will differ. Say "in one study" and show the source in small print. A few answers in the file look doubtful, so check each one before using it.
 
-Avoid: "Only geniuses...", "99% fail" without a source, "Are you smart enough?", "Difficulty: impossible" on something that looks impossible.
+## Topics to spread across
 
-**Comments:** ask for a score, not the answer, so nobody spoils it: "First try, or did you need the clue?" YouTube began rolling out picture and GIF comments in late 2026 ([report](https://www.notebookcheck.net/YouTube-opens-comment-section-to-pictures-and-GIFs-for-everyone-in-November.1427311.0.html)). Whether viewers can post their own screenshots is unconfirmed.
+Words and phrases · maps and flags · symbols on things you own · your own body · money · food · film and TV · music · games · sport · inventions · driving · internet culture · records and firsts · things you have done
 
-## First eight episodes
-
-Different topics on purpose. The facts come from the linked sources; check each source in full before recording.
-
-| # | Test | Format | Why people miss it |
-|---|---|---|---|
-| 1 | **Which swimmer is drowning?** | Trained eye | Real drowning is usually quiet: no waving, no shouting ([DAN](https://dan.org/alert-diver/article/what-drowning-really-looks-like/)). Lifeguards detect it faster and more often ([study](https://irep.ntu.ac.uk/id/eprint/41673)) |
-| 2 | **Which bike could you ride?** | Spot the mistake | About 4 in 10 non-cyclists got the chain, pedals or frame wrong ([Lawson](https://www.liverpool.ac.uk/~rlawson/cycleweb2.html), [NPR](https://www.npr.org/sections/13.7/2015/07/06/420513593/what-you-really-know-about-bicycles)) |
-| 3 | **Pull the low pedal back. Which way does the bike go?** | Predict | Backward, in normal gearing; very low gears differ ([Simons Foundation](https://www.simonsfoundation.org/news/mathematical-impressions-the-bicycle-pulling-puzzle/)) |
-| 4 | **What's hiding in this scan?** | Trained eye, reversed | 83% of 24 radiologists missed a gorilla 48 times the size of a nodule ([Drew 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3964612)). The viewer can beat the experts |
-| 5 | **Tilt the glass. Where does the water go?** | Predict | About 40% of adults don't keep the water level ([Proffitt](https://uva.theopenscholar.com/dennis-proffitt/publications/understanding-surface-orientation-liquids-0)) |
-| 6 | **Turn left. Which way do you push first?** | You already do this | You briefly steer the other way ([Guelph physics](https://physics.uoguelph.ca/news/2023/02/turning-right-go-left)) |
-| 7 | **The ball leaves the curved tube. Draw its path.** | Predict | A third of students drew a curve; it goes straight ([1980 study](https://csmonitor.com/1980/1217/121733.html)) |
-| 8 | **Four cards. Which do you flip?** | Decide | Typically under 10% get the abstract version right ([Stanovich & West](https://researchgate.net/profile/Keith-Stanovich/publication/228580834_Cognitive_Ability_and_Variation_in_Selection_Task_Performance/links/0deec5268138eeb619000000/Cognitive-Ability-and-Variation-in-Selection-Task-Performance.pdf)) |
+Never the same topic, title set or opening line twice in a row.
 
 ## Full script: episode 1
 
-Your voice, about 30 seconds. Every line is one breath.
+Your voice, about 32 seconds. One breath per line.
 
 | Time | Say | On screen |
 |---|---|---|
-| 0-3 s | "One of these swimmers is drowning. A lifeguard would already be moving." | First frame: busy pool from above, five swimmers, **WHO?** |
-| 3-6 s | "Pick one." | Three ticks. No music |
-| 6-9 s | "The one splashing? She's playing." | She turns grey |
-| 9-12 s | "The one waving? He needs help. But he can still call for it." | He gets an amber ring, not grey |
-| 12-14 s | "It's the quiet one." | Push in. Sound drops out |
-| 14-20 s | "Head low, tipped back. Body straight up. Arms pushing down, like climbing a ladder that isn't there." | One label per clue |
-| 20-24 s | "He usually can't shout. He may have less than a minute." | Clock |
-| 24-29 s | "Now you know what to look for. New pool. Go." | Different pool, five new swimmers. The quiet one glows on the last beat |
-| loop | | Cut straight to the first frame |
+| 0-2.5 s | "What gas is frozen inside dry ice?" | Smoking block, already pouring fog. **DRY ICE = FROZEN ___?** Ladder at the side, ELITE glowing |
+| 2.5-4.5 s | (silence) | NITROGEN · CARBON DIOXIDE · OXYGEN, three ticks |
+| 4.5-9 s | "Carbon dioxide. In one study, two in three said nitrogen. If you got it, you're sharp." | Wrong ones freeze and shatter. Step one lights: SHARP |
+| 9-13 s | "Level two beat nine in ten. What's the capital of Australia?" | Map drops in, pins shaking |
+| 13-15 s | (silence) | SYDNEY · MELBOURNE · CANBERRA, three ticks |
+| 15-20 s | "Not Sydney. Canberra. Got both? That's rare. Missed it? You're still in this." | Sydney's pin falls off. Step two lights: RARE |
+| 20-24 s | "Last one. What was the first thing ever raced at the Indianapolis Motor Speedway?" | Empty track, engines revving, no cars |
+| 24-26 s | (silence) | CARS · HORSES · BALLOONS, three ticks |
+| 26-31 s | "Balloons. Out of forty-nine people, one got it. If you did, you're elite." | Engine sound cuts to wind. Giant gas balloons rise off the track |
+| 31-32 s | "So, which level are you?" | ELITE lights, cut to the fog |
 
-**Why it fits:** it looks doable, the popular answers are knocked out one at a time, missing is normal, and the viewer wins round two with a skill that could matter.
+**Small print on screen:** "Coane & Umanath 2021, US adults 55+, 49 per question."
 
-**Before recording:** have a lifeguard or a rescue organisation's page confirm the signs and the timing. This one has to be right.
+**Pinned comment:** "Sharp, Rare or Elite? Be honest."
+
+**Second opening to test:** "Get the first one, you're sharp. Get the second, you're rare. Get the third, you're elite." It promises the whole ladder, but delays the first question by about four seconds. Keep question one on screen while saying it.
 
 ## Testing the idea
 
-Publish episodes 1-4, each a different format and topic. Compare "viewed vs swiped away" and average percentage viewed, then make two more of whichever leads. To test the trigger itself, make one plain-fact Short of similar length and quality and see whether the challenge videos beat it. A few videos can mislead, so act only on big gaps.
-
-One open question: a channel that jumps between topics may be harder for YouTube to match with an audience. Nothing here settles that. Keep the look, your voice and the five beats consistent so the *test* is what people subscribe to.
+Publish three ladders on different topics, one of them "How many have you done?". Look at where people leave. A drop at an answer means the next level started too late; a drop at a question means it looked too hard or too dull. Then make two more of whichever holds best.

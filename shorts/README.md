@@ -8,7 +8,7 @@
 | 2 | **Split-second machines**: what happens inside, in slow motion | `airbag` | "In a crash, your airbag has to beat your face to the steering wheel." |
 | 3 | **Space "what if"**: one continuous fall with a live depth counter | `jupiter` | "If you jumped into Jupiter, you would never hit the ground." |
 
-> **Current direction:** the channel is built on a trigger, not a topic: *"let's see if I can do this."* Formats, episodes and a full script are in [`formats.md`](../.claude/skills/shorts-psychology/formats.md); the psychology is in [`lessons.md`](../.claude/skills/shorts-psychology/lessons.md). The three pilots and the niche ranking below came first and are kept as background. **The pilots use an AI voice, so re-record them before publishing.**
+> **Current direction:** the channel is built on a trigger, not a topic: *"let's see if I can do this."* Each Short is a ladder of three questions with instant answers. The structure and a full script are in [`formats.md`](../.claude/skills/shorts-psychology/formats.md); the psychology is in [`lessons.md`](../.claude/skills/shorts-psychology/lessons.md). The three pilots and the niche ranking below came first and are kept as background. **The pilots use an AI voice, so re-record them before publishing.**
 
 ## How the pilot niches were picked (superseded)
 

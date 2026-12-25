@@ -33,25 +33,30 @@ Do not save the strongest word for the end of the first sentence.
 - **"Impossible" can backfire.** On hard tasks the effect *reverses*: people assume they are worse than others ([replicated 2022, 756 people](https://cambridge.org/core/services/aop-cambridge-core/content/view/3FA56FE11BABF1005793F0FBD243EC80/S1930297500009189a.pdf/both-better-and-worse-than-others-depending-on-difficultyreplication-and-extensions-of-krugers-1999-above-and-below-averageeffects.pdf)). **A**
   → **It must look easy and be hard.** Familiar object, simple question, surprising answer.
 - **Failing makes people tune out.** In five studies (1,674 people), being told they were wrong bruised the ego and they learned *less*. They learned fine from *other people's* mistakes ([Eskreis-Winkler & Fishbach 2019](https://pubmed.ncbi.nlm.nih.gov/31702452/)). **A**
-  → Make missing it normal ("4 in 10 people pick this one"), let someone on screen fail first, and give a win before the end.
+  → Make missing it normal ("two in three said nitrogen"), and let everyone back in at the next level.
 - **There is no magic difficulty.** Some studies find a sweet spot, one suggesting about 70% success ([2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8482356)); a pre-registered one found none ([2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9890114)). **B**, mixed.
 - **Near-misses are overrated.** The slot-machine finding that "almost winning" keeps people playing has failed to replicate ([2019](https://www.ualberta.ca/science/science-news/2019/september/gambling-behaviour-near-misses)). **B**
 
 No study found tests "only experts know this" as a video hook. That part is a well-supported bet, not a fact.
 
-**Hint, don't ask.** "Are you an expert?" invites "no". "A lifeguard would already be moving" lets them cast themselves. In 46,605 brand TikTok hooks, curiosity and urgency did better than speaking directly to the viewer ([preprint](https://sciety.org/articles/activity/10.31235/osf.io/rj2mz_v1), correlation only). **C**
+**Hint, don't ask.** "Are you an expert?" invites "no". "This one beat nine in ten" lets them cast themselves. In 46,605 brand TikTok hooks, curiosity and urgency did better than speaking directly to the viewer ([preprint](https://sciety.org/articles/activity/10.31235/osf.io/rj2mz_v1), correlation only). **C**
 
-**The five beats**
+**Instant feedback**
 
-| Beat | Time (30 s) | What happens | Why |
-|---|---|---|---|
-| **Test** | 0-2 s | The puzzle is on screen, in one glance | "I can do this" |
-| **Commit** | 2-6 s | "Pick one." A short count | A guess makes the answer theirs |
-| **Miss** | 6-12 s | Knock out the popular wrong answers one by one. Never mock | The question stays open, and missing is normal |
-| **Tell** | 12-22 s | What trained people look for, shown not told | They gain the skill |
-| **Win** | 22-30 s | A new round they can now solve, looping into the first | They leave feeling sharp |
+- **Rewards work best straight away.** In five experiments, an immediate bonus kept almost 20% more people going than a delayed one, even after the bonus stopped ([Woolley & Fishbach 2018](https://news.cornell.edu/stories/2018/06/its-about-time-immediate-rewards-boost-motivation)), and a [2022 follow-up](https://pmc.ncbi.nlm.nih.gov/articles/PMC9150741) agreed. **B**, for tasks, not videos.
+- **But "correct!" ends curiosity.** Across ten experiments, telling people they were right wiped out nearly all their wish to know more. Learning they were *wrong* raised it, most of all when they had been sure ([Metcalfe 2023](https://research.tilburguniversity.edu/en/publications/curiosity-the-effects-of-feedback-and-confidence-on-the-desire-to/)). **A**
+  → Give the answer fast, then open the next question in the same breath. Choose questions people are confidently wrong about.
 
-**Use true difficulty.** "Only 1% can solve this" is usually invented. Real failure rates are stranger and safer: 84 of 85 students could not draw the Apple logo. `formats.md` lists more.
+**Rising levels**
+
+- **A level feels better when there are levels below it.** Adding a lower elite tier made the top tier feel more special, and letting more people into the top made it feel less so. Names like gold and silver were enough ([Drèze & Nunes 2009](https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Feeling-Superior-final-8-20-08.pdf)). **B**
+- **People push harder when the end is close and visible.** A head start towards a goal also increases persistence ([Nunes & Drèze 2006](https://msbfile03.usc.edu/digitalmeasures/jnunes/intellcont/Endowed%20Progress%20Effect-1.pdf)). **B**
+  → Show the whole ladder from the first frame, and light a step early.
+- **Easy first is sensible, not proven.** Results on question order are mixed. The stronger reason is above: failing early makes people tune out.
+
+**The ladder:** question, short count, answer, title, next question at once. Three levels, each harder and stranger. The full structure and a script are in `formats.md`.
+
+**Use true difficulty.** "Only 1% can solve this" is usually invented. Use titles, published numbers, or results from your own viewers.
 
 ## 3. What holds attention
 
@@ -108,7 +113,7 @@ The "show the problem, give the fix, compare the results" ad is PAS with a befor
 **One upgrade has evidence.** Ads showing the *steps* of a change were more believable than plain before/after ads, except when people wanted instant results. Yet in 250 weight-loss ads, 36% used before/after and 0.8% showed the steps ([Cian, Longoni & Krishna 2020](https://journals.sagepub.com/doi/abs/10.1177/0022243720904758)). **B**
 → Animation can show the inside of the change. That is this format's edge.
 
-**Shape for an explainer without a test, 25-40 s.** For challenge videos use the five beats in section 2.
+**Shape for an explainer without a test, 25-40 s.** For challenge videos use the ladder in section 2.
 
 | Time | Beat | Job |
 |---|---|---|
@@ -146,8 +151,9 @@ YouTube does not publish cut-offs, so compare with your own last ten Shorts. Thi
 | Slow leak in the middle | No open question, or one long shot | Add a question or split the longest line |
 | Drop in the last 3 s | It sounds finished | Cut the outro and loop |
 | Average watched above 100% | Replays | Do that again |
-| Good retention, few comments | Nothing to boast about | Ask for their score, not the answer: "First try, or did you need the clue?" |
-| Drop right after the reveal | They were wrong and left | Soften the miss, bring the second round forward |
+| Good retention, few comments | Nothing to boast about | Ask which level they reached, not for the answer |
+| Drop right after an answer | Curiosity closed | Start the next question sooner |
+| Drop at level one | Too hard, or looks like school | Easier, more familiar first question |
 
 Change one thing per test, or you won't know what worked.
 
