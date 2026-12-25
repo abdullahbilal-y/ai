@@ -1,0 +1,33 @@
+{
+ "giraffe": {"voice":"af_heart","speed":1.13,"lines":[
+  ["hook","Every time a giraffe takes a drink, its brain should explode.",0.28],
+  ["height","Its head sits two meters above its heart.",0.12],
+  ["pump","So that heart, twenty-five pounds of muscle, pumps at roughly double your blood pressure, just to push blood up there.",0.25],
+  ["drop","Now drop the head to the ground.",0.15],
+  ["rush","Suddenly gravity flips, and all that pressure comes rushing down at the brain.",0.3],
+  ["valve","But look inside the neck. One-way valves in the vein snap shut, so blood can't flood backwards.",0.22],
+  ["net","And right before the brain, the artery splits into a net of tiny vessels that soaks up the surge.",0.28],
+  ["up","Then the head whips back up. Blood stored in the neck drops into the heart, for one giant pump.",0.2],
+  ["end","No fainting. No explosion. And it survives this",0.0]]},
+ "airbag": {"voice":"af_heart","speed":1.15,"lines":[
+  ["hook","In a crash, your airbag has to beat your face to the steering wheel.",0.25],
+  ["stop","The car stops. You don't.",0.2],
+  ["body","Your body keeps flying forward at full speed.",0.2],
+  ["sense","A tiny sensor feels the jolt, and a computer has to decide. Real crash, or just a pothole?",0.25],
+  ["spark","Crash. It fires a spark into this metal can, and solid pellets flash into gas.",0.2],
+  ["burst","The bag punches out at around two hundred miles an hour.",0.2],
+  ["full","Fifty milliseconds in, it's full. You haven't even blinked.",0.3],
+  ["trick","But here's the trick. If it stayed full, you'd bounce right off it.",0.2],
+  ["vent","So there are holes in the back. It's already leaking as you land, letting you sink in, instead of slamming to a stop.",0.25],
+  ["end","And all of this is over before you even know you're",0.0]]},
+ "jupiter": {"voice":"af_heart","speed":1.13,"lines":[
+  ["hook","If you jumped into Jupiter, you would never hit the ground.",0.2],
+  ["none","Because there isn't one.",0.35],
+  ["clouds","First, you'd drop through clouds of frozen ammonia, colder than anywhere on Earth.",0.22],
+  ["dark","Then the sunlight fades, the heat climbs, and the air starts crushing you.",0.25],
+  ["probe","Around a hundred miles down, you'd pass the deepest point we've ever reached. NASA's Galileo probe lasted just fifty-eight minutes.",0.28],
+  ["liquid","Keep falling, and the gas gets so thick, it slowly becomes a liquid. No splash. No surface.",0.25],
+  ["metal","Deeper still, hydrogen is squeezed so hard, it turns into liquid metal. This is what powers Jupiter's giant magnetic field.",0.25],
+  ["core","And at the very bottom? A fuzzy, half-dissolved core, hotter than the surface of the sun.",0.25],
+  ["end","So, no landing. Which means,",0.0]]}
+}

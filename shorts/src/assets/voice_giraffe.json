@@ -1,0 +1,793 @@
+{
+"dur": 35.943,
+"lines": [
+{
+"k": "hook",
+"s": 0.0,
+"e": 3.246,
+"text": "Every time a giraffe takes a drink, its brain should explode."
+},
+{
+"k": "height",
+"s": 3.526,
+"e": 5.396,
+"text": "Its head sits two meters above its heart."
+},
+{
+"k": "pump",
+"s": 5.516,
+"e": 11.325,
+"text": "So that heart, twenty-five pounds of muscle, pumps at roughly double your blood pressure, just to push blood up there."
+},
+{
+"k": "drop",
+"s": 11.575,
+"e": 12.978,
+"text": "Now drop the head to the ground."
+},
+{
+"k": "rush",
+"s": 13.128,
+"e": 16.885,
+"text": "Suddenly gravity flips, and all that pressure comes rushing down at the brain."
+},
+{
+"k": "valve",
+"s": 17.185,
+"e": 22.469,
+"text": "But look inside the neck. One-way valves in the vein snap shut, so blood can't flood backwards."
+},
+{
+"k": "net",
+"s": 22.689,
+"e": 27.699,
+"text": "And right before the brain, the artery splits into a net of tiny vessels that soaks up the surge."
+},
+{
+"k": "up",
+"s": 27.979,
+"e": 32.808,
+"text": "Then the head whips back up. Blood stored in the neck drops into the heart, for one giant pump."
+},
+{
+"k": "end",
+"s": 33.008,
+"e": 35.943,
+"text": "No fainting. No explosion. And it survives this"
+}
+],
+"words": [
+{
+"w": "Every",
+"s": 0.0,
+"e": 0.24,
+"line": "hook"
+},
+{
+"w": "time",
+"s": 0.24,
+"e": 0.48,
+"line": "hook"
+},
+{
+"w": "a",
+"s": 0.48,
+"e": 0.56,
+"line": "hook"
+},
+{
+"w": "giraffe",
+"s": 0.56,
+"e": 1.2,
+"line": "hook"
+},
+{
+"w": "takes",
+"s": 1.2,
+"e": 1.44,
+"line": "hook"
+},
+{
+"w": "a",
+"s": 1.44,
+"e": 1.52,
+"line": "hook"
+},
+{
+"w": "drink,",
+"s": 1.52,
+"e": 2.0,
+"line": "hook"
+},
+{
+"w": "its",
+"s": 2.0,
+"e": 2.24,
+"line": "hook"
+},
+{
+"w": "brain",
+"s": 2.24,
+"e": 2.64,
+"line": "hook"
+},
+{
+"w": "should",
+"s": 2.64,
+"e": 2.88,
+"line": "hook"
+},
+{
+"w": "explode.",
+"s": 2.88,
+"e": 3.246,
+"line": "hook"
+},
+{
+"w": "Its",
+"s": 3.526,
+"e": 3.766,
+"line": "height"
+},
+{
+"w": "head",
+"s": 3.766,
+"e": 3.926,
+"line": "height"
+},
+{
+"w": "sits",
+"s": 3.926,
+"e": 4.246,
+"line": "height"
+},
+{
+"w": "two",
+"s": 4.246,
+"e": 4.406,
+"line": "height"
+},
+{
+"w": "meters",
+"s": 4.406,
+"e": 4.726,
+"line": "height"
+},
+{
+"w": "above",
+"s": 4.726,
+"e": 5.046,
+"line": "height"
+},
+{
+"w": "its",
+"s": 5.046,
+"e": 5.286,
+"line": "height"
+},
+{
+"w": "heart.",
+"s": 5.286,
+"e": 5.396,
+"line": "height"
+},
+{
+"w": "So",
+"s": 5.516,
+"e": 5.756,
+"line": "pump"
+},
+{
+"w": "that",
+"s": 5.756,
+"e": 5.916,
+"line": "pump"
+},
+{
+"w": "heart,",
+"s": 5.916,
+"e": 6.254,
+"line": "pump"
+},
+{
+"w": "twenty-five",
+"s": 6.254,
+"e": 6.876,
+"line": "pump"
+},
+{
+"w": "pounds",
+"s": 6.876,
+"e": 7.196,
+"line": "pump"
+},
+{
+"w": "of",
+"s": 7.196,
+"e": 7.356,
+"line": "pump"
+},
+{
+"w": "muscle,",
+"s": 7.356,
+"e": 7.916,
+"line": "pump"
+},
+{
+"w": "pumps",
+"s": 7.916,
+"e": 8.236,
+"line": "pump"
+},
+{
+"w": "at",
+"s": 8.236,
+"e": 8.396,
+"line": "pump"
+},
+{
+"w": "roughly",
+"s": 8.396,
+"e": 8.716,
+"line": "pump"
+},
+{
+"w": "double",
+"s": 8.716,
+"e": 9.116,
+"line": "pump"
+},
+{
+"w": "your",
+"s": 9.116,
+"e": 9.196,
+"line": "pump"
+},
+{
+"w": "blood",
+"s": 9.196,
+"e": 9.596,
+"line": "pump"
+},
+{
+"w": "pressure,",
+"s": 9.596,
+"e": 10.156,
+"line": "pump"
+},
+{
+"w": "just",
+"s": 10.156,
+"e": 10.396,
+"line": "pump"
+},
+{
+"w": "to",
+"s": 10.396,
+"e": 10.476,
+"line": "pump"
+},
+{
+"w": "push",
+"s": 10.476,
+"e": 10.716,
+"line": "pump"
+},
+{
+"w": "blood",
+"s": 10.716,
+"e": 11.036,
+"line": "pump"
+},
+{
+"w": "up",
+"s": 11.036,
+"e": 11.276,
+"line": "pump"
+},
+{
+"w": "there.",
+"s": 11.276,
+"e": 11.325,
+"line": "pump"
+},
+{
+"w": "Now",
+"s": 11.575,
+"e": 11.815,
+"line": "drop"
+},
+{
+"w": "drop",
+"s": 11.815,
+"e": 12.215,
+"line": "drop"
+},
+{
+"w": "the",
+"s": 12.215,
+"e": 12.295,
+"line": "drop"
+},
+{
+"w": "head",
+"s": 12.295,
+"e": 12.535,
+"line": "drop"
+},
+{
+"w": "to",
+"s": 12.535,
+"e": 12.615,
+"line": "drop"
+},
+{
+"w": "the",
+"s": 12.615,
+"e": 12.775,
+"line": "drop"
+},
+{
+"w": "ground.",
+"s": 12.775,
+"e": 12.978,
+"line": "drop"
+},
+{
+"w": "Suddenly",
+"s": 13.128,
+"e": 13.688,
+"line": "rush"
+},
+{
+"w": "gravity",
+"s": 13.688,
+"e": 14.088,
+"line": "rush"
+},
+{
+"w": "flips,",
+"s": 14.088,
+"e": 14.568,
+"line": "rush"
+},
+{
+"w": "and",
+"s": 14.568,
+"e": 14.728,
+"line": "rush"
+},
+{
+"w": "all",
+"s": 14.728,
+"e": 14.968,
+"line": "rush"
+},
+{
+"w": "that",
+"s": 14.968,
+"e": 15.128,
+"line": "rush"
+},
+{
+"w": "pressure",
+"s": 15.128,
+"e": 15.528,
+"line": "rush"
+},
+{
+"w": "comes",
+"s": 15.528,
+"e": 15.768,
+"line": "rush"
+},
+{
+"w": "rushing",
+"s": 15.768,
+"e": 16.168,
+"line": "rush"
+},
+{
+"w": "down",
+"s": 16.168,
+"e": 16.328,
+"line": "rush"
+},
+{
+"w": "at",
+"s": 16.328,
+"e": 16.488,
+"line": "rush"
+},
+{
+"w": "the",
+"s": 16.488,
+"e": 16.568,
+"line": "rush"
+},
+{
+"w": "brain.",
+"s": 16.568,
+"e": 16.885,
+"line": "rush"
+},
+{
+"w": "But",
+"s": 17.185,
+"e": 17.425,
+"line": "valve"
+},
+{
+"w": "look",
+"s": 17.425,
+"e": 17.585,
+"line": "valve"
+},
+{
+"w": "inside",
+"s": 17.585,
+"e": 17.985,
+"line": "valve"
+},
+{
+"w": "the",
+"s": 17.985,
+"e": 18.065,
+"line": "valve"
+},
+{
+"w": "neck.",
+"s": 18.065,
+"e": 18.498,
+"line": "valve"
+},
+{
+"w": "One-way",
+"s": 18.498,
+"e": 19.105,
+"line": "valve"
+},
+{
+"w": "valves",
+"s": 19.105,
+"e": 19.425,
+"line": "valve"
+},
+{
+"w": "in",
+"s": 19.425,
+"e": 19.585,
+"line": "valve"
+},
+{
+"w": "the",
+"s": 19.585,
+"e": 19.665,
+"line": "valve"
+},
+{
+"w": "vein",
+"s": 19.665,
+"e": 19.985,
+"line": "valve"
+},
+{
+"w": "snap",
+"s": 19.985,
+"e": 20.465,
+"line": "valve"
+},
+{
+"w": "shut,",
+"s": 20.465,
+"e": 20.865,
+"line": "valve"
+},
+{
+"w": "so",
+"s": 20.865,
+"e": 21.025,
+"line": "valve"
+},
+{
+"w": "blood",
+"s": 21.025,
+"e": 21.345,
+"line": "valve"
+},
+{
+"w": "can't",
+"s": 21.345,
+"e": 21.665,
+"line": "valve"
+},
+{
+"w": "flood",
+"s": 21.665,
+"e": 22.065,
+"line": "valve"
+},
+{
+"w": "backwards.",
+"s": 22.065,
+"e": 22.469,
+"line": "valve"
+},
+{
+"w": "And",
+"s": 22.689,
+"e": 22.929,
+"line": "net"
+},
+{
+"w": "right",
+"s": 22.929,
+"e": 23.169,
+"line": "net"
+},
+{
+"w": "before",
+"s": 23.169,
+"e": 23.329,
+"line": "net"
+},
+{
+"w": "the",
+"s": 23.329,
+"e": 23.489,
+"line": "net"
+},
+{
+"w": "brain,",
+"s": 23.489,
+"e": 24.049,
+"line": "net"
+},
+{
+"w": "the",
+"s": 24.049,
+"e": 24.129,
+"line": "net"
+},
+{
+"w": "artery",
+"s": 24.129,
+"e": 24.689,
+"line": "net"
+},
+{
+"w": "splits",
+"s": 24.689,
+"e": 25.169,
+"line": "net"
+},
+{
+"w": "into",
+"s": 25.169,
+"e": 25.329,
+"line": "net"
+},
+{
+"w": "a",
+"s": 25.329,
+"e": 25.409,
+"line": "net"
+},
+{
+"w": "net",
+"s": 25.409,
+"e": 25.649,
+"line": "net"
+},
+{
+"w": "of",
+"s": 25.649,
+"e": 25.809,
+"line": "net"
+},
+{
+"w": "tiny",
+"s": 25.809,
+"e": 26.129,
+"line": "net"
+},
+{
+"w": "vessels",
+"s": 26.129,
+"e": 26.609,
+"line": "net"
+},
+{
+"w": "that",
+"s": 26.609,
+"e": 26.769,
+"line": "net"
+},
+{
+"w": "soaks",
+"s": 26.769,
+"e": 27.169,
+"line": "net"
+},
+{
+"w": "up",
+"s": 27.169,
+"e": 27.249,
+"line": "net"
+},
+{
+"w": "the",
+"s": 27.249,
+"e": 27.329,
+"line": "net"
+},
+{
+"w": "surge.",
+"s": 27.329,
+"e": 27.699,
+"line": "net"
+},
+{
+"w": "Then",
+"s": 27.979,
+"e": 28.139,
+"line": "up"
+},
+{
+"w": "the",
+"s": 28.139,
+"e": 28.219,
+"line": "up"
+},
+{
+"w": "head",
+"s": 28.219,
+"e": 28.459,
+"line": "up"
+},
+{
+"w": "whips",
+"s": 28.459,
+"e": 28.859,
+"line": "up"
+},
+{
+"w": "back",
+"s": 28.859,
+"e": 29.019,
+"line": "up"
+},
+{
+"w": "up.",
+"s": 29.019,
+"e": 29.286,
+"line": "up"
+},
+{
+"w": "Blood",
+"s": 29.286,
+"e": 29.819,
+"line": "up"
+},
+{
+"w": "stored",
+"s": 29.819,
+"e": 30.219,
+"line": "up"
+},
+{
+"w": "in",
+"s": 30.219,
+"e": 30.299,
+"line": "up"
+},
+{
+"w": "the",
+"s": 30.299,
+"e": 30.379,
+"line": "up"
+},
+{
+"w": "neck",
+"s": 30.379,
+"e": 30.699,
+"line": "up"
+},
+{
+"w": "drops",
+"s": 30.699,
+"e": 31.019,
+"line": "up"
+},
+{
+"w": "into",
+"s": 31.019,
+"e": 31.179,
+"line": "up"
+},
+{
+"w": "the",
+"s": 31.179,
+"e": 31.339,
+"line": "up"
+},
+{
+"w": "heart,",
+"s": 31.339,
+"e": 31.739,
+"line": "up"
+},
+{
+"w": "for",
+"s": 31.739,
+"e": 31.979,
+"line": "up"
+},
+{
+"w": "one",
+"s": 31.979,
+"e": 32.139,
+"line": "up"
+},
+{
+"w": "giant",
+"s": 32.139,
+"e": 32.539,
+"line": "up"
+},
+{
+"w": "pump.",
+"s": 32.539,
+"e": 32.808,
+"line": "up"
+},
+{
+"w": "No",
+"s": 33.008,
+"e": 33.328,
+"line": "end"
+},
+{
+"w": "fainting.",
+"s": 33.328,
+"e": 33.968,
+"line": "end"
+},
+{
+"w": "No",
+"s": 33.968,
+"e": 34.128,
+"line": "end"
+},
+{
+"w": "explosion.",
+"s": 34.128,
+"e": 34.848,
+"line": "end"
+},
+{
+"w": "And",
+"s": 34.848,
+"e": 35.088,
+"line": "end"
+},
+{
+"w": "it",
+"s": 35.088,
+"e": 35.248,
+"line": "end"
+},
+{
+"w": "survives",
+"s": 35.248,
+"e": 35.728,
+"line": "end"
+},
+{
+"w": "this",
+"s": 35.728,
+"e": 35.943,
+"line": "end"
+}
+]
+}

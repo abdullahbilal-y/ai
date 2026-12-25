@@ -1,0 +1,775 @@
+{
+"dur": 40.21,
+"lines": [
+{
+"k": "hook",
+"s": 0.0,
+"e": 2.685,
+"text": "If you jumped into Jupiter, you would never hit the ground."
+},
+{
+"k": "none",
+"s": 2.885,
+"e": 3.978,
+"text": "Because there isn't one."
+},
+{
+"k": "clouds",
+"s": 4.328,
+"e": 8.487,
+"text": "First, you'd drop through clouds of frozen ammonia, colder than anywhere on Earth."
+},
+{
+"k": "dark",
+"s": 8.707,
+"e": 12.288,
+"text": "Then the sunlight fades, the heat climbs, and the air starts crushing you."
+},
+{
+"k": "probe",
+"s": 12.538,
+"e": 19.702,
+"text": "Around a hundred miles down, you'd pass the deepest point we've ever reached. NASA's Galileo probe lasted just fifty-eight minutes."
+},
+{
+"k": "liquid",
+"s": 19.982,
+"e": 25.431,
+"text": "Keep falling, and the gas gets so thick, it slowly becomes a liquid. No splash. No surface."
+},
+{
+"k": "metal",
+"s": 25.681,
+"e": 33.282,
+"text": "Deeper still, hydrogen is squeezed so hard, it turns into liquid metal. This is what powers Jupiter's giant magnetic field."
+},
+{
+"k": "core",
+"s": 33.532,
+"e": 38.284,
+"text": "And at the very bottom? A fuzzy, half-dissolved core, hotter than the surface of the sun."
+},
+{
+"k": "end",
+"s": 38.534,
+"e": 40.21,
+"text": "So, no landing. Which means,"
+}
+],
+"words": [
+{
+"w": "If",
+"s": 0.0,
+"e": 0.08,
+"line": "hook"
+},
+{
+"w": "you",
+"s": 0.08,
+"e": 0.24,
+"line": "hook"
+},
+{
+"w": "jumped",
+"s": 0.24,
+"e": 0.56,
+"line": "hook"
+},
+{
+"w": "into",
+"s": 0.56,
+"e": 0.72,
+"line": "hook"
+},
+{
+"w": "Jupiter,",
+"s": 0.72,
+"e": 1.52,
+"line": "hook"
+},
+{
+"w": "you",
+"s": 1.52,
+"e": 1.6,
+"line": "hook"
+},
+{
+"w": "would",
+"s": 1.6,
+"e": 1.84,
+"line": "hook"
+},
+{
+"w": "never",
+"s": 1.84,
+"e": 2.0,
+"line": "hook"
+},
+{
+"w": "hit",
+"s": 2.0,
+"e": 2.24,
+"line": "hook"
+},
+{
+"w": "the",
+"s": 2.24,
+"e": 2.4,
+"line": "hook"
+},
+{
+"w": "ground.",
+"s": 2.4,
+"e": 2.685,
+"line": "hook"
+},
+{
+"w": "Because",
+"s": 2.885,
+"e": 3.285,
+"line": "none"
+},
+{
+"w": "there",
+"s": 3.285,
+"e": 3.445,
+"line": "none"
+},
+{
+"w": "isn't",
+"s": 3.445,
+"e": 3.845,
+"line": "none"
+},
+{
+"w": "one.",
+"s": 3.845,
+"e": 3.978,
+"line": "none"
+},
+{
+"w": "First,",
+"s": 4.328,
+"e": 4.634,
+"line": "clouds"
+},
+{
+"w": "you'd",
+"s": 4.634,
+"e": 4.888,
+"line": "clouds"
+},
+{
+"w": "drop",
+"s": 4.888,
+"e": 5.208,
+"line": "clouds"
+},
+{
+"w": "through",
+"s": 5.208,
+"e": 5.368,
+"line": "clouds"
+},
+{
+"w": "clouds",
+"s": 5.368,
+"e": 5.848,
+"line": "clouds"
+},
+{
+"w": "of",
+"s": 5.848,
+"e": 5.928,
+"line": "clouds"
+},
+{
+"w": "frozen",
+"s": 5.928,
+"e": 6.408,
+"line": "clouds"
+},
+{
+"w": "ammonia,",
+"s": 6.408,
+"e": 7.128,
+"line": "clouds"
+},
+{
+"w": "colder",
+"s": 7.128,
+"e": 7.608,
+"line": "clouds"
+},
+{
+"w": "than",
+"s": 7.608,
+"e": 7.688,
+"line": "clouds"
+},
+{
+"w": "anywhere",
+"s": 7.688,
+"e": 8.088,
+"line": "clouds"
+},
+{
+"w": "on",
+"s": 8.088,
+"e": 8.248,
+"line": "clouds"
+},
+{
+"w": "Earth.",
+"s": 8.248,
+"e": 8.487,
+"line": "clouds"
+},
+{
+"w": "Then",
+"s": 8.707,
+"e": 8.867,
+"line": "dark"
+},
+{
+"w": "the",
+"s": 8.867,
+"e": 8.947,
+"line": "dark"
+},
+{
+"w": "sunlight",
+"s": 8.947,
+"e": 9.507,
+"line": "dark"
+},
+{
+"w": "fades,",
+"s": 9.507,
+"e": 9.987,
+"line": "dark"
+},
+{
+"w": "the",
+"s": 9.987,
+"e": 10.067,
+"line": "dark"
+},
+{
+"w": "heat",
+"s": 10.067,
+"e": 10.307,
+"line": "dark"
+},
+{
+"w": "climbs,",
+"s": 10.307,
+"e": 10.867,
+"line": "dark"
+},
+{
+"w": "and",
+"s": 10.867,
+"e": 11.027,
+"line": "dark"
+},
+{
+"w": "the",
+"s": 11.027,
+"e": 11.107,
+"line": "dark"
+},
+{
+"w": "air",
+"s": 11.107,
+"e": 11.427,
+"line": "dark"
+},
+{
+"w": "starts",
+"s": 11.427,
+"e": 11.747,
+"line": "dark"
+},
+{
+"w": "crushing",
+"s": 11.747,
+"e": 12.227,
+"line": "dark"
+},
+{
+"w": "you.",
+"s": 12.227,
+"e": 12.288,
+"line": "dark"
+},
+{
+"w": "Around",
+"s": 12.538,
+"e": 12.938,
+"line": "probe"
+},
+{
+"w": "a",
+"s": 12.938,
+"e": 13.018,
+"line": "probe"
+},
+{
+"w": "hundred",
+"s": 13.018,
+"e": 13.338,
+"line": "probe"
+},
+{
+"w": "miles",
+"s": 13.338,
+"e": 13.738,
+"line": "probe"
+},
+{
+"w": "down,",
+"s": 13.738,
+"e": 14.138,
+"line": "probe"
+},
+{
+"w": "you'd",
+"s": 14.138,
+"e": 14.458,
+"line": "probe"
+},
+{
+"w": "pass",
+"s": 14.458,
+"e": 14.698,
+"line": "probe"
+},
+{
+"w": "the",
+"s": 14.698,
+"e": 14.778,
+"line": "probe"
+},
+{
+"w": "deepest",
+"s": 14.778,
+"e": 15.178,
+"line": "probe"
+},
+{
+"w": "point",
+"s": 15.178,
+"e": 15.498,
+"line": "probe"
+},
+{
+"w": "we've",
+"s": 15.498,
+"e": 15.818,
+"line": "probe"
+},
+{
+"w": "ever",
+"s": 15.818,
+"e": 15.978,
+"line": "probe"
+},
+{
+"w": "reached.",
+"s": 15.978,
+"e": 16.664,
+"line": "probe"
+},
+{
+"w": "NASA's",
+"s": 16.664,
+"e": 17.178,
+"line": "probe"
+},
+{
+"w": "Galileo",
+"s": 17.178,
+"e": 17.818,
+"line": "probe"
+},
+{
+"w": "probe",
+"s": 17.818,
+"e": 18.298,
+"line": "probe"
+},
+{
+"w": "lasted",
+"s": 18.298,
+"e": 18.698,
+"line": "probe"
+},
+{
+"w": "just",
+"s": 18.698,
+"e": 18.923,
+"line": "probe"
+},
+{
+"w": "fifty-eight",
+"s": 18.923,
+"e": 19.418,
+"line": "probe"
+},
+{
+"w": "minutes.",
+"s": 19.418,
+"e": 19.702,
+"line": "probe"
+},
+{
+"w": "Keep",
+"s": 19.982,
+"e": 20.222,
+"line": "liquid"
+},
+{
+"w": "falling,",
+"s": 20.222,
+"e": 20.622,
+"line": "liquid"
+},
+{
+"w": "and",
+"s": 20.622,
+"e": 20.782,
+"line": "liquid"
+},
+{
+"w": "the",
+"s": 20.782,
+"e": 20.862,
+"line": "liquid"
+},
+{
+"w": "gas",
+"s": 20.862,
+"e": 21.182,
+"line": "liquid"
+},
+{
+"w": "gets",
+"s": 21.182,
+"e": 21.422,
+"line": "liquid"
+},
+{
+"w": "so",
+"s": 21.422,
+"e": 21.582,
+"line": "liquid"
+},
+{
+"w": "thick,",
+"s": 21.582,
+"e": 21.982,
+"line": "liquid"
+},
+{
+"w": "it",
+"s": 21.982,
+"e": 22.222,
+"line": "liquid"
+},
+{
+"w": "slowly",
+"s": 22.222,
+"e": 22.622,
+"line": "liquid"
+},
+{
+"w": "becomes",
+"s": 22.622,
+"e": 22.942,
+"line": "liquid"
+},
+{
+"w": "a",
+"s": 22.942,
+"e": 23.022,
+"line": "liquid"
+},
+{
+"w": "liquid.",
+"s": 23.022,
+"e": 23.822,
+"line": "liquid"
+},
+{
+"w": "No",
+"s": 23.822,
+"e": 24.062,
+"line": "liquid"
+},
+{
+"w": "splash.",
+"s": 24.062,
+"e": 24.782,
+"line": "liquid"
+},
+{
+"w": "No",
+"s": 24.782,
+"e": 25.022,
+"line": "liquid"
+},
+{
+"w": "surface.",
+"s": 25.022,
+"e": 25.431,
+"line": "liquid"
+},
+{
+"w": "Deeper",
+"s": 25.681,
+"e": 26.081,
+"line": "metal"
+},
+{
+"w": "still,",
+"s": 26.081,
+"e": 26.401,
+"line": "metal"
+},
+{
+"w": "hydrogen",
+"s": 26.401,
+"e": 27.041,
+"line": "metal"
+},
+{
+"w": "is",
+"s": 27.041,
+"e": 27.121,
+"line": "metal"
+},
+{
+"w": "squeezed",
+"s": 27.121,
+"e": 27.841,
+"line": "metal"
+},
+{
+"w": "so",
+"s": 27.841,
+"e": 28.001,
+"line": "metal"
+},
+{
+"w": "hard,",
+"s": 28.001,
+"e": 28.561,
+"line": "metal"
+},
+{
+"w": "it",
+"s": 28.561,
+"e": 28.721,
+"line": "metal"
+},
+{
+"w": "turns",
+"s": 28.721,
+"e": 28.961,
+"line": "metal"
+},
+{
+"w": "into",
+"s": 28.961,
+"e": 29.201,
+"line": "metal"
+},
+{
+"w": "liquid",
+"s": 29.201,
+"e": 29.681,
+"line": "metal"
+},
+{
+"w": "metal.",
+"s": 29.681,
+"e": 30.481,
+"line": "metal"
+},
+{
+"w": "This",
+"s": 30.481,
+"e": 30.641,
+"line": "metal"
+},
+{
+"w": "is",
+"s": 30.641,
+"e": 30.801,
+"line": "metal"
+},
+{
+"w": "what",
+"s": 30.801,
+"e": 30.961,
+"line": "metal"
+},
+{
+"w": "powers",
+"s": 30.961,
+"e": 31.281,
+"line": "metal"
+},
+{
+"w": "Jupiter's",
+"s": 31.281,
+"e": 32.081,
+"line": "metal"
+},
+{
+"w": "giant",
+"s": 32.081,
+"e": 32.481,
+"line": "metal"
+},
+{
+"w": "magnetic",
+"s": 32.481,
+"e": 33.041,
+"line": "metal"
+},
+{
+"w": "field.",
+"s": 33.041,
+"e": 33.282,
+"line": "metal"
+},
+{
+"w": "And",
+"s": 33.532,
+"e": 33.692,
+"line": "core"
+},
+{
+"w": "at",
+"s": 33.692,
+"e": 33.852,
+"line": "core"
+},
+{
+"w": "the",
+"s": 33.852,
+"e": 34.012,
+"line": "core"
+},
+{
+"w": "very",
+"s": 34.012,
+"e": 34.172,
+"line": "core"
+},
+{
+"w": "bottom?",
+"s": 34.172,
+"e": 34.892,
+"line": "core"
+},
+{
+"w": "A",
+"s": 34.892,
+"e": 34.972,
+"line": "core"
+},
+{
+"w": "fuzzy,",
+"s": 34.972,
+"e": 35.38,
+"line": "core"
+},
+{
+"w": "half-dissolved",
+"s": 35.38,
+"e": 36.332,
+"line": "core"
+},
+{
+"w": "core,",
+"s": 36.332,
+"e": 36.812,
+"line": "core"
+},
+{
+"w": "hotter",
+"s": 36.812,
+"e": 37.212,
+"line": "core"
+},
+{
+"w": "than",
+"s": 37.212,
+"e": 37.292,
+"line": "core"
+},
+{
+"w": "the",
+"s": 37.292,
+"e": 37.452,
+"line": "core"
+},
+{
+"w": "surface",
+"s": 37.452,
+"e": 37.852,
+"line": "core"
+},
+{
+"w": "of",
+"s": 37.852,
+"e": 37.932,
+"line": "core"
+},
+{
+"w": "the",
+"s": 37.932,
+"e": 38.012,
+"line": "core"
+},
+{
+"w": "sun.",
+"s": 38.012,
+"e": 38.284,
+"line": "core"
+},
+{
+"w": "So,",
+"s": 38.534,
+"e": 38.854,
+"line": "end"
+},
+{
+"w": "no",
+"s": 38.854,
+"e": 39.014,
+"line": "end"
+},
+{
+"w": "landing.",
+"s": 39.014,
+"e": 39.654,
+"line": "end"
+},
+{
+"w": "Which",
+"s": 39.654,
+"e": 39.894,
+"line": "end"
+},
+{
+"w": "means,",
+"s": 39.894,
+"e": 40.21,
+"line": "end"
+}
+]
+}

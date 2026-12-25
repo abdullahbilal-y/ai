@@ -1,0 +1,829 @@
+{
+"dur": 34.998,
+"lines": [
+{
+"k": "hook",
+"s": 0.0,
+"e": 3.057,
+"text": "In a crash, your airbag has to beat your face to the steering wheel."
+},
+{
+"k": "stop",
+"s": 3.307,
+"e": 4.565,
+"text": "The car stops. You don't."
+},
+{
+"k": "body",
+"s": 4.765,
+"e": 6.853,
+"text": "Your body keeps flying forward at full speed."
+},
+{
+"k": "sense",
+"s": 7.053,
+"e": 12.421,
+"text": "A tiny sensor feels the jolt, and a computer has to decide. Real crash, or just a pothole?"
+},
+{
+"k": "spark",
+"s": 12.671,
+"e": 17.015,
+"text": "Crash. It fires a spark into this metal can, and solid pellets flash into gas."
+},
+{
+"k": "burst",
+"s": 17.215,
+"e": 19.929,
+"text": "The bag punches out at around two hundred miles an hour."
+},
+{
+"k": "full",
+"s": 20.129,
+"e": 23.034,
+"text": "Fifty milliseconds in, it's full. You haven't even blinked."
+},
+{
+"k": "trick",
+"s": 23.334,
+"e": 26.374,
+"text": "But here's the trick. If it stayed full, you'd bounce right off it."
+},
+{
+"k": "vent",
+"s": 26.574,
+"e": 32.321,
+"text": "So there are holes in the back. It's already leaking as you land, letting you sink in, instead of slamming to a stop."
+},
+{
+"k": "end",
+"s": 32.571,
+"e": 34.998,
+"text": "And all of this is over before you even know you're"
+}
+],
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.16,
+"line": "hook"
+},
+{
+"w": "a",
+"s": 0.16,
+"e": 0.24,
+"line": "hook"
+},
+{
+"w": "crash,",
+"s": 0.24,
+"e": 0.72,
+"line": "hook"
+},
+{
+"w": "your",
+"s": 0.72,
+"e": 0.88,
+"line": "hook"
+},
+{
+"w": "airbag",
+"s": 0.88,
+"e": 1.44,
+"line": "hook"
+},
+{
+"w": "has",
+"s": 1.44,
+"e": 1.52,
+"line": "hook"
+},
+{
+"w": "to",
+"s": 1.52,
+"e": 1.68,
+"line": "hook"
+},
+{
+"w": "beat",
+"s": 1.68,
+"e": 1.92,
+"line": "hook"
+},
+{
+"w": "your",
+"s": 1.92,
+"e": 2.0,
+"line": "hook"
+},
+{
+"w": "face",
+"s": 2.0,
+"e": 2.24,
+"line": "hook"
+},
+{
+"w": "to",
+"s": 2.24,
+"e": 2.4,
+"line": "hook"
+},
+{
+"w": "the",
+"s": 2.4,
+"e": 2.48,
+"line": "hook"
+},
+{
+"w": "steering",
+"s": 2.48,
+"e": 2.88,
+"line": "hook"
+},
+{
+"w": "wheel.",
+"s": 2.88,
+"e": 3.057,
+"line": "hook"
+},
+{
+"w": "The",
+"s": 3.307,
+"e": 3.387,
+"line": "stop"
+},
+{
+"w": "car",
+"s": 3.387,
+"e": 3.707,
+"line": "stop"
+},
+{
+"w": "stops.",
+"s": 3.707,
+"e": 4.267,
+"line": "stop"
+},
+{
+"w": "You",
+"s": 4.267,
+"e": 4.347,
+"line": "stop"
+},
+{
+"w": "don't.",
+"s": 4.347,
+"e": 4.565,
+"line": "stop"
+},
+{
+"w": "Your",
+"s": 4.765,
+"e": 4.925,
+"line": "body"
+},
+{
+"w": "body",
+"s": 4.925,
+"e": 5.245,
+"line": "body"
+},
+{
+"w": "keeps",
+"s": 5.245,
+"e": 5.565,
+"line": "body"
+},
+{
+"w": "flying",
+"s": 5.565,
+"e": 5.885,
+"line": "body"
+},
+{
+"w": "forward",
+"s": 5.885,
+"e": 6.285,
+"line": "body"
+},
+{
+"w": "at",
+"s": 6.285,
+"e": 6.365,
+"line": "body"
+},
+{
+"w": "full",
+"s": 6.365,
+"e": 6.605,
+"line": "body"
+},
+{
+"w": "speed.",
+"s": 6.605,
+"e": 6.853,
+"line": "body"
+},
+{
+"w": "A",
+"s": 7.053,
+"e": 7.213,
+"line": "sense"
+},
+{
+"w": "tiny",
+"s": 7.213,
+"e": 7.533,
+"line": "sense"
+},
+{
+"w": "sensor",
+"s": 7.533,
+"e": 7.933,
+"line": "sense"
+},
+{
+"w": "feels",
+"s": 7.933,
+"e": 8.253,
+"line": "sense"
+},
+{
+"w": "the",
+"s": 8.253,
+"e": 8.333,
+"line": "sense"
+},
+{
+"w": "jolt,",
+"s": 8.333,
+"e": 8.893,
+"line": "sense"
+},
+{
+"w": "and",
+"s": 8.893,
+"e": 9.053,
+"line": "sense"
+},
+{
+"w": "a",
+"s": 9.053,
+"e": 9.133,
+"line": "sense"
+},
+{
+"w": "computer",
+"s": 9.133,
+"e": 9.693,
+"line": "sense"
+},
+{
+"w": "has",
+"s": 9.693,
+"e": 9.853,
+"line": "sense"
+},
+{
+"w": "to",
+"s": 9.853,
+"e": 9.933,
+"line": "sense"
+},
+{
+"w": "decide.",
+"s": 9.933,
+"e": 10.733,
+"line": "sense"
+},
+{
+"w": "Real",
+"s": 10.733,
+"e": 11.133,
+"line": "sense"
+},
+{
+"w": "crash,",
+"s": 11.133,
+"e": 11.533,
+"line": "sense"
+},
+{
+"w": "or",
+"s": 11.533,
+"e": 11.773,
+"line": "sense"
+},
+{
+"w": "just",
+"s": 11.773,
+"e": 11.933,
+"line": "sense"
+},
+{
+"w": "a",
+"s": 11.933,
+"e": 12.013,
+"line": "sense"
+},
+{
+"w": "pothole?",
+"s": 12.013,
+"e": 12.421,
+"line": "sense"
+},
+{
+"w": "Crash.",
+"s": 12.671,
+"e": 13.231,
+"line": "spark"
+},
+{
+"w": "It",
+"s": 13.231,
+"e": 13.311,
+"line": "spark"
+},
+{
+"w": "fires",
+"s": 13.311,
+"e": 13.631,
+"line": "spark"
+},
+{
+"w": "a",
+"s": 13.631,
+"e": 13.711,
+"line": "spark"
+},
+{
+"w": "spark",
+"s": 13.711,
+"e": 14.111,
+"line": "spark"
+},
+{
+"w": "into",
+"s": 14.111,
+"e": 14.271,
+"line": "spark"
+},
+{
+"w": "this",
+"s": 14.271,
+"e": 14.351,
+"line": "spark"
+},
+{
+"w": "metal",
+"s": 14.351,
+"e": 14.751,
+"line": "spark"
+},
+{
+"w": "can,",
+"s": 14.751,
+"e": 15.151,
+"line": "spark"
+},
+{
+"w": "and",
+"s": 15.151,
+"e": 15.311,
+"line": "spark"
+},
+{
+"w": "solid",
+"s": 15.311,
+"e": 15.711,
+"line": "spark"
+},
+{
+"w": "pellets",
+"s": 15.711,
+"e": 16.271,
+"line": "spark"
+},
+{
+"w": "flash",
+"s": 16.271,
+"e": 16.591,
+"line": "spark"
+},
+{
+"w": "into",
+"s": 16.591,
+"e": 16.831,
+"line": "spark"
+},
+{
+"w": "gas.",
+"s": 16.831,
+"e": 17.015,
+"line": "spark"
+},
+{
+"w": "The",
+"s": 17.215,
+"e": 17.295,
+"line": "burst"
+},
+{
+"w": "bag",
+"s": 17.295,
+"e": 17.615,
+"line": "burst"
+},
+{
+"w": "punches",
+"s": 17.615,
+"e": 18.095,
+"line": "burst"
+},
+{
+"w": "out",
+"s": 18.095,
+"e": 18.335,
+"line": "burst"
+},
+{
+"w": "at",
+"s": 18.335,
+"e": 18.575,
+"line": "burst"
+},
+{
+"w": "around",
+"s": 18.575,
+"e": 18.815,
+"line": "burst"
+},
+{
+"w": "two",
+"s": 18.815,
+"e": 18.975,
+"line": "burst"
+},
+{
+"w": "hundred",
+"s": 18.975,
+"e": 19.295,
+"line": "burst"
+},
+{
+"w": "miles",
+"s": 19.295,
+"e": 19.615,
+"line": "burst"
+},
+{
+"w": "an",
+"s": 19.615,
+"e": 19.775,
+"line": "burst"
+},
+{
+"w": "hour.",
+"s": 19.775,
+"e": 19.929,
+"line": "burst"
+},
+{
+"w": "Fifty",
+"s": 20.129,
+"e": 20.369,
+"line": "full"
+},
+{
+"w": "milliseconds",
+"s": 20.369,
+"e": 21.089,
+"line": "full"
+},
+{
+"w": "in,",
+"s": 21.089,
+"e": 21.409,
+"line": "full"
+},
+{
+"w": "it's",
+"s": 21.409,
+"e": 21.649,
+"line": "full"
+},
+{
+"w": "full.",
+"s": 21.649,
+"e": 21.969,
+"line": "full"
+},
+{
+"w": "You",
+"s": 21.969,
+"e": 22.129,
+"line": "full"
+},
+{
+"w": "haven't",
+"s": 22.129,
+"e": 22.529,
+"line": "full"
+},
+{
+"w": "even",
+"s": 22.529,
+"e": 22.689,
+"line": "full"
+},
+{
+"w": "blinked.",
+"s": 22.689,
+"e": 23.034,
+"line": "full"
+},
+{
+"w": "But",
+"s": 23.334,
+"e": 23.494,
+"line": "trick"
+},
+{
+"w": "here's",
+"s": 23.494,
+"e": 23.814,
+"line": "trick"
+},
+{
+"w": "the",
+"s": 23.814,
+"e": 23.974,
+"line": "trick"
+},
+{
+"w": "trick.",
+"s": 23.974,
+"e": 24.374,
+"line": "trick"
+},
+{
+"w": "If",
+"s": 24.374,
+"e": 24.534,
+"line": "trick"
+},
+{
+"w": "it",
+"s": 24.534,
+"e": 24.694,
+"line": "trick"
+},
+{
+"w": "stayed",
+"s": 24.694,
+"e": 25.014,
+"line": "trick"
+},
+{
+"w": "full,",
+"s": 25.014,
+"e": 25.254,
+"line": "trick"
+},
+{
+"w": "you'd",
+"s": 25.254,
+"e": 25.574,
+"line": "trick"
+},
+{
+"w": "bounce",
+"s": 25.574,
+"e": 25.974,
+"line": "trick"
+},
+{
+"w": "right",
+"s": 25.974,
+"e": 26.134,
+"line": "trick"
+},
+{
+"w": "off",
+"s": 26.134,
+"e": 26.374,
+"line": "trick"
+},
+{
+"w": "it.",
+"s": 26.374,
+"e": 26.374,
+"line": "trick"
+},
+{
+"w": "So",
+"s": 26.574,
+"e": 26.814,
+"line": "vent"
+},
+{
+"w": "there",
+"s": 26.814,
+"e": 26.894,
+"line": "vent"
+},
+{
+"w": "are",
+"s": 26.894,
+"e": 27.054,
+"line": "vent"
+},
+{
+"w": "holes",
+"s": 27.054,
+"e": 27.454,
+"line": "vent"
+},
+{
+"w": "in",
+"s": 27.454,
+"e": 27.534,
+"line": "vent"
+},
+{
+"w": "the",
+"s": 27.534,
+"e": 27.694,
+"line": "vent"
+},
+{
+"w": "back.",
+"s": 27.694,
+"e": 28.174,
+"line": "vent"
+},
+{
+"w": "It's",
+"s": 28.174,
+"e": 28.414,
+"line": "vent"
+},
+{
+"w": "already",
+"s": 28.414,
+"e": 28.734,
+"line": "vent"
+},
+{
+"w": "leaking",
+"s": 28.734,
+"e": 29.214,
+"line": "vent"
+},
+{
+"w": "as",
+"s": 29.214,
+"e": 29.294,
+"line": "vent"
+},
+{
+"w": "you",
+"s": 29.294,
+"e": 29.454,
+"line": "vent"
+},
+{
+"w": "land,",
+"s": 29.454,
+"e": 29.854,
+"line": "vent"
+},
+{
+"w": "letting",
+"s": 29.854,
+"e": 30.174,
+"line": "vent"
+},
+{
+"w": "you",
+"s": 30.174,
+"e": 30.334,
+"line": "vent"
+},
+{
+"w": "sink",
+"s": 30.334,
+"e": 30.654,
+"line": "vent"
+},
+{
+"w": "in,",
+"s": 30.654,
+"e": 30.894,
+"line": "vent"
+},
+{
+"w": "instead",
+"s": 30.894,
+"e": 31.214,
+"line": "vent"
+},
+{
+"w": "of",
+"s": 31.214,
+"e": 31.374,
+"line": "vent"
+},
+{
+"w": "slamming",
+"s": 31.374,
+"e": 31.854,
+"line": "vent"
+},
+{
+"w": "to",
+"s": 31.854,
+"e": 31.934,
+"line": "vent"
+},
+{
+"w": "a",
+"s": 31.934,
+"e": 32.094,
+"line": "vent"
+},
+{
+"w": "stop.",
+"s": 32.094,
+"e": 32.321,
+"line": "vent"
+},
+{
+"w": "And",
+"s": 32.571,
+"e": 32.811,
+"line": "end"
+},
+{
+"w": "all",
+"s": 32.811,
+"e": 32.971,
+"line": "end"
+},
+{
+"w": "of",
+"s": 32.971,
+"e": 33.131,
+"line": "end"
+},
+{
+"w": "this",
+"s": 33.131,
+"e": 33.371,
+"line": "end"
+},
+{
+"w": "is",
+"s": 33.371,
+"e": 33.611,
+"line": "end"
+},
+{
+"w": "over",
+"s": 33.611,
+"e": 34.011,
+"line": "end"
+},
+{
+"w": "before",
+"s": 34.011,
+"e": 34.171,
+"line": "end"
+},
+{
+"w": "you",
+"s": 34.171,
+"e": 34.411,
+"line": "end"
+},
+{
+"w": "even",
+"s": 34.411,
+"e": 34.571,
+"line": "end"
+},
+{
+"w": "know",
+"s": 34.571,
+"e": 34.811,
+"line": "end"
+},
+{
+"w": "you're",
+"s": 34.811,
+"e": 34.998,
+"line": "end"
+}
+]
+}
